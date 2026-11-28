@@ -1,26 +1,35 @@
 {
-  "updatedAt": "2026-11-24T18:23:26.151Z",
+  "updatedAt": "2026-11-28T21:54:51.091Z",
   "teams": [
     {
       "pos": 1,
       "name": "Gentofte Volley.3",
-      "k": 5,
-      "v": 4,
+      "k": 6,
+      "v": 5,
       "t": 1,
-      "sets": "14-6",
-      "pts": 13
+      "sets": "17-6",
+      "pts": 16
     },
     {
       "pos": 2,
       "name": "KSV.2",
-      "k": 6,
+      "k": 7,
       "v": 4,
-      "t": 2,
-      "sets": "14-8",
+      "t": 3,
+      "sets": "14-11",
       "pts": 13
     },
     {
       "pos": 3,
+      "name": "VK Næstved",
+      "k": 5,
+      "v": 3,
+      "t": 2,
+      "sets": "9-9",
+      "pts": 9
+    },
+    {
+      "pos": 4,
       "name": "Amager Volley.3",
       "k": 6,
       "v": 3,
@@ -29,7 +38,7 @@
       "pts": 9
     },
     {
-      "pos": 4,
+      "pos": 5,
       "name": "Aarby Volley",
       "k": 4,
       "v": 2,
@@ -38,7 +47,7 @@
       "pts": 8
     },
     {
-      "pos": 5,
+      "pos": 6,
       "name": "B1960",
       "k": 5,
       "v": 2,
@@ -47,7 +56,7 @@
       "pts": 7
     },
     {
-      "pos": 6,
+      "pos": 7,
       "name": "Grøndal EV",
       "k": 4,
       "v": 2,
@@ -56,21 +65,12 @@
       "pts": 6
     },
     {
-      "pos": 7,
-      "name": "VK Næstved",
-      "k": 4,
-      "v": 2,
-      "t": 2,
-      "sets": "6-9",
-      "pts": 6
-    },
-    {
       "pos": 8,
       "name": "Hillerød G&I",
-      "k": 6,
+      "k": 7,
       "v": 2,
-      "t": 4,
-      "sets": "8-12",
+      "t": 5,
+      "sets": "8-15",
       "pts": 6
     },
     {
@@ -380,8 +380,8 @@
       "away": "Hillerød G&I",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "77421",
@@ -393,8 +393,8 @@
       "away": "VK Næstved",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "77395",
