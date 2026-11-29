@@ -686,14 +686,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77681",
       "status": "pending",
-      "nextCheckAt": "2026-11-28T22:54:51.800Z",
+      "nextCheckAt": "2026-11-29T04:05:38.049Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-11-28T21:54:51.800Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -956,14 +956,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77383",
       "status": "pending",
-      "nextCheckAt": "2026-11-28T22:54:51.800Z",
+      "nextCheckAt": "2026-11-29T04:05:38.049Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-11-28T21:54:51.800Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -1453,14 +1453,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77856",
       "status": "review",
-      "nextCheckAt": "2026-11-28T23:45:53.667Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77856",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77856"
       },
-      "failures": 13,
+      "failures": 14,
       "reason": "Missing or out-of-order service endpoint.",
-      "lastCheckedAt": "2026-11-27T23:45:53.667Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -1561,14 +1561,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76167",
       "status": "review",
-      "nextCheckAt": "2026-11-28T23:45:53.667Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76167",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76167"
       },
-      "failures": 20,
+      "failures": 21,
       "reason": "Substitution creates a duplicate player.",
-      "lastCheckedAt": "2026-11-27T23:45:53.667Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -2601,14 +2601,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77700",
       "status": "pending",
-      "nextCheckAt": "2026-11-28T22:54:51.800Z",
+      "nextCheckAt": "2026-11-29T04:05:38.049Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-11-28T21:54:51.800Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -2801,14 +2801,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=75345",
       "status": "review",
-      "nextCheckAt": "2026-11-28T23:45:53.667Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=75345",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=75345"
       },
-      "failures": 27,
+      "failures": 28,
       "reason": "Substitution creates a duplicate player.",
-      "lastCheckedAt": "2026-11-27T23:45:53.667Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -3044,14 +3044,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78045",
       "status": "review",
-      "nextCheckAt": "2026-11-28T23:45:53.667Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78045",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78045"
       },
-      "failures": 27,
+      "failures": 28,
       "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-11-27T23:45:53.667Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -3982,14 +3982,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77712",
       "status": "pending",
-      "nextCheckAt": "2026-11-28T22:54:51.800Z",
+      "nextCheckAt": "2026-11-29T04:05:38.049Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-11-28T21:54:51.800Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -5128,14 +5128,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77848",
       "status": "review",
-      "nextCheckAt": "2026-11-28T15:39:11.041Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77848",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77848"
       },
-      "failures": 53,
+      "failures": 54,
       "reason": "Substitution creates a duplicate player.",
-      "lastCheckedAt": "2026-11-27T15:39:11.041Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -5178,14 +5178,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78038",
       "status": "review",
-      "nextCheckAt": "2026-11-28T15:39:11.041Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78038",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78038"
       },
-      "failures": 53,
+      "failures": 54,
       "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-11-27T15:39:11.041Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -5199,14 +5199,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78039",
       "status": "review",
-      "nextCheckAt": "2026-11-28T15:39:11.041Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78039",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78039"
       },
-      "failures": 53,
+      "failures": 54,
       "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-11-27T15:39:11.041Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -5247,14 +5247,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76144",
       "status": "review",
-      "nextCheckAt": "2026-11-28T15:39:11.041Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76144",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76144"
       },
-      "failures": 55,
+      "failures": 56,
       "reason": "Sanctions entered on scoresheet: review required before attributing points to serves.",
-      "lastCheckedAt": "2026-11-27T15:39:11.041Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -5411,7 +5411,7 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77425",
       "status": "review",
-      "nextCheckAt": "2026-11-28T23:45:53.667Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77425",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77425",
@@ -5421,9 +5421,9 @@
       },
       "file": "matches/77425.json",
       "reason": "PDF set result differs from the published match result.",
-      "failures": 44,
+      "failures": 45,
       "sets": 4,
-      "lastCheckedAt": "2026-11-27T23:45:53.667Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-10-07T11:26:56.242Z",
       "liberoVersion": 1,
@@ -5440,7 +5440,7 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77579",
       "status": "review",
-      "nextCheckAt": "2026-11-28T23:45:53.667Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77579",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77579",
@@ -5450,9 +5450,9 @@
       },
       "file": "matches/77579.json",
       "reason": "PDF set result differs from the published match result.",
-      "failures": 41,
+      "failures": 42,
       "sets": 4,
-      "lastCheckedAt": "2026-11-27T23:45:53.667Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-10-16T05:55:54.995Z",
       "liberoVersion": 1,
@@ -5498,14 +5498,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77613",
       "status": "pending",
-      "nextCheckAt": "2026-11-28T06:01:26.721Z",
+      "nextCheckAt": "2026-11-29T04:05:38.049Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-11-28T05:01:26.721Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5
     },
     {
@@ -5750,14 +5750,14 @@
       "matchNumber": "149403",
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76641",
       "status": "review",
-      "nextCheckAt": "2026-11-28T23:45:53.667Z",
+      "nextCheckAt": "2026-11-30T03:05:38.049Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76641",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76641"
       },
-      "failures": 64,
+      "failures": 65,
       "reason": "Service endpoints exceed the final score.",
-      "lastCheckedAt": "2026-11-27T23:45:53.667Z",
+      "lastCheckedAt": "2026-11-29T03:05:38.049Z",
       "parserVersion": 5,
       "bestOf": 5
     },
@@ -6094,5 +6094,5 @@
       "liberoNextCheckAt": "2026-11-29T03:55:13.254Z"
     }
   ],
-  "lastCheckedAt": "2026-11-28T21:54:51.800Z"
+  "lastCheckedAt": "2026-11-29T03:05:38.049Z"
 }
