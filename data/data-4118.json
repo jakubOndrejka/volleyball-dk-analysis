@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-25T22:37:02.021Z",
+  "updatedAt": "2026-11-29T12:08:12.333Z",
   "teams": [
     {
       "pos": 1,
       "name": "VLI",
-      "k": 6,
-      "v": 5,
+      "k": 7,
+      "v": 6,
       "t": 1,
-      "sets": "17-7",
-      "pts": 16
+      "sets": "20-7",
+      "pts": 19
     },
     {
       "pos": 2,
@@ -49,10 +49,10 @@
     {
       "pos": 6,
       "name": "RS Rødovre",
-      "k": 6,
+      "k": 7,
       "v": 3,
-      "t": 3,
-      "sets": "11-10",
+      "t": 4,
+      "sets": "11-13",
       "pts": 9
     },
     {
@@ -480,8 +480,8 @@
       "away": "VLI",
       "venue": "Rødovrehallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "75338",

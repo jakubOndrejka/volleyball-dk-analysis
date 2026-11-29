@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:56:44.449Z",
+  "updatedAt": "2026-11-29T12:08:11.193Z",
   "teams": [
     {
       "pos": 1,
@@ -527,19 +527,6 @@
       "completed": false
     },
     {
-      "matchId": "76193",
-      "matchNumber": "148955",
-      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76193",
-      "date": "2027-01-09",
-      "time": "13:00",
-      "home": "Rosenlund Volley",
-      "away": "Brøndby VK Wildcard",
-      "venue": "Ny Rosenlundhal",
-      "mapsUrl": null,
-      "score": null,
-      "completed": false
-    },
-    {
       "matchId": "76191",
       "matchNumber": "148953",
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76191",
@@ -587,6 +574,19 @@
       "home": "Enghave VK",
       "away": "Lyngby-Gladsaxe Volley.2",
       "venue": "Bavnehøjhallen",
+      "mapsUrl": null,
+      "score": null,
+      "completed": false
+    },
+    {
+      "matchId": "76193",
+      "matchNumber": "148955",
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76193",
+      "date": "2027-01-21",
+      "time": "20:00",
+      "home": "Rosenlund Volley",
+      "away": "Brøndby VK Wildcard",
+      "venue": "Ny Rosenlundhal",
       "mapsUrl": null,
       "score": null,
       "completed": false
