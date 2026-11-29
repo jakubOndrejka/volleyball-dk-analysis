@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:08:11.193Z",
+  "updatedAt": "2026-11-29T20:40:01.159Z",
   "teams": [
     {
       "pos": 1,
@@ -21,6 +21,15 @@
     },
     {
       "pos": 3,
+      "name": "Enghave VK",
+      "k": 7,
+      "v": 4,
+      "t": 3,
+      "sets": "16-12",
+      "pts": 14
+    },
+    {
+      "pos": 4,
       "name": "Rosenlund Volley",
       "k": 5,
       "v": 4,
@@ -29,31 +38,22 @@
       "pts": 12
     },
     {
-      "pos": 4,
-      "name": "Enghave VK",
-      "k": 6,
+      "pos": 5,
+      "name": "VLI.2",
+      "k": 5,
       "v": 3,
-      "t": 3,
-      "sets": "13-10",
-      "pts": 11
+      "t": 2,
+      "sets": "12-8",
+      "pts": 10
     },
     {
-      "pos": 5,
+      "pos": 6,
       "name": "Frederiksberg Volley",
       "k": 7,
       "v": 3,
       "t": 4,
       "sets": "11-15",
       "pts": 10
-    },
-    {
-      "pos": 6,
-      "name": "VLI.2",
-      "k": 4,
-      "v": 3,
-      "t": 1,
-      "sets": "10-5",
-      "pts": 9
     },
     {
       "pos": 7,
@@ -445,8 +445,8 @@
       "away": "Enghave VK",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null,
-      "completed": false
+      "score": "2-3",
+      "completed": true
     },
     {
       "matchId": "76180",

@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-11-28T14:17:50.457Z",
+  "updatedAt": "2026-11-29T20:40:01.421Z",
   "teams": [
     {
       "pos": 1,
       "name": "Hvidovre VK.3",
-      "k": 6,
-      "v": 6,
+      "k": 7,
+      "v": 7,
       "t": 0,
-      "sets": "18-7",
-      "pts": 18
+      "sets": "21-7",
+      "pts": 21
     },
     {
       "pos": 2,
       "name": "Kanalbyens IF",
-      "k": 6,
-      "v": 5,
+      "k": 7,
+      "v": 6,
       "t": 1,
-      "sets": "17-3",
-      "pts": 16
+      "sets": "20-3",
+      "pts": 19
     },
     {
       "pos": 3,
@@ -40,10 +40,10 @@
     {
       "pos": 5,
       "name": "Glostrup IC.2",
-      "k": 5,
+      "k": 6,
       "v": 2,
-      "t": 3,
-      "sets": "11-11",
+      "t": 4,
+      "sets": "11-14",
       "pts": 8
     },
     {
@@ -76,10 +76,10 @@
     {
       "pos": 9,
       "name": "VLI.4",
-      "k": 5,
+      "k": 6,
       "v": 0,
-      "t": 5,
-      "sets": "4-15",
+      "t": 6,
+      "sets": "4-18",
       "pts": 1
     }
   ],
@@ -432,8 +432,8 @@
       "away": "Hvidovre VK.3",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "77660",
@@ -445,8 +445,8 @@
       "away": "Kanalbyens IF",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "77715",

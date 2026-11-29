@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:56:45.241Z",
+  "updatedAt": "2026-11-29T20:40:01.829Z",
   "teams": [
     {
       "pos": 1,
@@ -22,20 +22,20 @@
     {
       "pos": 3,
       "name": "Kanalbyens IF",
-      "k": 5,
-      "v": 3,
+      "k": 6,
+      "v": 4,
       "t": 2,
-      "sets": "12-10",
-      "pts": 10
+      "sets": "15-12",
+      "pts": 13
     },
     {
       "pos": 4,
       "name": "Glostrup IC.2",
-      "k": 4,
+      "k": 5,
       "v": 3,
-      "t": 1,
-      "sets": "10-6",
-      "pts": 9
+      "t": 2,
+      "sets": "12-9",
+      "pts": 10
     },
     {
       "pos": 5,
@@ -371,8 +371,8 @@
       "away": "Kanalbyens IF",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "2-3",
+      "completed": true
     },
     {
       "matchId": "77587",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:08:12.333Z",
+  "updatedAt": "2026-11-29T20:40:01.564Z",
   "teams": [
     {
       "pos": 1,
@@ -21,6 +21,15 @@
     },
     {
       "pos": 3,
+      "name": "DTU Volley",
+      "k": 6,
+      "v": 5,
+      "t": 1,
+      "sets": "15-5",
+      "pts": 15
+    },
+    {
+      "pos": 4,
       "name": "Gentofte Volley.2",
       "k": 6,
       "v": 4,
@@ -29,22 +38,13 @@
       "pts": 13
     },
     {
-      "pos": 4,
-      "name": "KSV",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "14-10",
-      "pts": 13
-    },
-    {
       "pos": 5,
-      "name": "DTU Volley",
-      "k": 5,
+      "name": "KSV",
+      "k": 7,
       "v": 4,
-      "t": 1,
-      "sets": "12-5",
-      "pts": 12
+      "t": 3,
+      "sets": "14-13",
+      "pts": 13
     },
     {
       "pos": 6,
@@ -493,8 +493,8 @@
       "away": "DTU Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "75359",

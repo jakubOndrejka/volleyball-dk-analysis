@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:17:49.757Z",
+  "updatedAt": "2026-11-29T20:40:00.737Z",
   "teams": [
     {
       "pos": 1,
@@ -57,21 +57,21 @@
     },
     {
       "pos": 7,
+      "name": "KV 61",
+      "k": 6,
+      "v": 2,
+      "t": 4,
+      "sets": "9-14",
+      "pts": 7
+    },
+    {
+      "pos": 8,
       "name": "Lynge Uggeløse",
       "k": 5,
       "v": 2,
       "t": 3,
       "sets": "7-10",
       "pts": 6
-    },
-    {
-      "pos": 8,
-      "name": "KV 61",
-      "k": 5,
-      "v": 1,
-      "t": 4,
-      "sets": "6-13",
-      "pts": 4
     },
     {
       "pos": 9,
@@ -85,10 +85,10 @@
     {
       "pos": 10,
       "name": "Amager Volley.2",
-      "k": 5,
+      "k": 6,
       "v": 0,
-      "t": 5,
-      "sets": "2-15",
+      "t": 6,
+      "sets": "3-18",
       "pts": 0
     }
   ],
@@ -480,8 +480,8 @@
       "away": "Amager Volley.2",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": null,
-      "completed": false
+      "score": "3-1",
+      "completed": true
     },
     {
       "matchId": "76264",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:54:51.091Z",
+  "updatedAt": "2026-11-29T20:40:01.729Z",
   "teams": [
     {
       "pos": 1,
@@ -21,6 +21,15 @@
     },
     {
       "pos": 3,
+      "name": "Grøndal EV",
+      "k": 5,
+      "v": 3,
+      "t": 2,
+      "sets": "10-8",
+      "pts": 9
+    },
+    {
+      "pos": 4,
       "name": "VK Næstved",
       "k": 5,
       "v": 3,
@@ -29,7 +38,7 @@
       "pts": 9
     },
     {
-      "pos": 4,
+      "pos": 5,
       "name": "Amager Volley.3",
       "k": 6,
       "v": 3,
@@ -38,49 +47,40 @@
       "pts": 9
     },
     {
-      "pos": 5,
-      "name": "Aarby Volley",
-      "k": 4,
+      "pos": 6,
+      "name": "B1960",
+      "k": 6,
       "v": 2,
-      "t": 2,
-      "sets": "10-8",
+      "t": 4,
+      "sets": "12-12",
       "pts": 8
     },
     {
-      "pos": 6,
-      "name": "B1960",
+      "pos": 7,
+      "name": "Aarby Volley",
       "k": 5,
       "v": 2,
       "t": 3,
-      "sets": "10-9",
-      "pts": 7
-    },
-    {
-      "pos": 7,
-      "name": "Grøndal EV",
-      "k": 4,
-      "v": 2,
-      "t": 2,
-      "sets": "7-8",
-      "pts": 6
+      "sets": "10-11",
+      "pts": 8
     },
     {
       "pos": 8,
+      "name": "Farum-Holte.2",
+      "k": 5,
+      "v": 2,
+      "t": 3,
+      "sets": "8-12",
+      "pts": 7
+    },
+    {
+      "pos": 9,
       "name": "Hillerød G&I",
       "k": 7,
       "v": 2,
       "t": 5,
       "sets": "8-15",
       "pts": 6
-    },
-    {
-      "pos": 9,
-      "name": "Farum-Holte.2",
-      "k": 4,
-      "v": 1,
-      "t": 3,
-      "sets": "5-10",
-      "pts": 4
     }
   ],
   "fixtures": [
@@ -406,8 +406,8 @@
       "away": "Aarby Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "77378",
@@ -419,8 +419,8 @@
       "away": "Farum-Holte.2",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "2-3",
+      "completed": true
     },
     {
       "matchId": "77373",
