@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:54:51.165Z",
+  "updatedAt": "2026-11-29T10:56:45.241Z",
   "teams": [
     {
       "pos": 1,
@@ -39,30 +39,30 @@
     },
     {
       "pos": 5,
-      "name": "VLI.4",
-      "k": 5,
+      "name": "Gentofte Volley.4",
+      "k": 6,
       "v": 2,
-      "t": 3,
-      "sets": "7-10",
-      "pts": 6
+      "t": 4,
+      "sets": "10-14",
+      "pts": 7
     },
     {
       "pos": 6,
+      "name": "VLI.4",
+      "k": 6,
+      "v": 2,
+      "t": 4,
+      "sets": "7-13",
+      "pts": 6
+    },
+    {
+      "pos": 7,
       "name": "Ishøj Volley.2",
       "k": 6,
       "v": 2,
       "t": 4,
       "sets": "9-15",
       "pts": 6
-    },
-    {
-      "pos": 7,
-      "name": "Gentofte Volley.4",
-      "k": 5,
-      "v": 1,
-      "t": 4,
-      "sets": "7-14",
-      "pts": 4
     },
     {
       "pos": 8,
@@ -358,8 +358,8 @@
       "away": "Gentofte Volley.4",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "77570",

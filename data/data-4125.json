@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:17:49.899Z",
+  "updatedAt": "2026-11-29T10:56:44.449Z",
   "teams": [
     {
       "pos": 1,
@@ -13,11 +13,11 @@
     {
       "pos": 2,
       "name": "KSV.3",
-      "k": 7,
-      "v": 4,
+      "k": 8,
+      "v": 5,
       "t": 3,
-      "sets": "14-13",
-      "pts": 13
+      "sets": "17-13",
+      "pts": 16
     },
     {
       "pos": 3,
@@ -58,10 +58,10 @@
     {
       "pos": 7,
       "name": "Lyngby-Gladsaxe Volley.2",
-      "k": 5,
+      "k": 6,
       "v": 1,
-      "t": 4,
-      "sets": "7-13",
+      "t": 5,
+      "sets": "7-16",
       "pts": 3
     },
     {
@@ -432,8 +432,8 @@
       "away": "KSV.3",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "76177",
