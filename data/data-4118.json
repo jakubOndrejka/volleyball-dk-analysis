@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:40:01.564Z",
+  "updatedAt": "2026-12-01T02:29:11.774Z",
   "teams": [
     {
       "pos": 1,
@@ -536,19 +536,6 @@
       "completed": false
     },
     {
-      "matchId": "75368",
-      "matchNumber": "148130",
-      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=75368",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "home": "VLI",
-      "away": "KSV",
-      "venue": "Kedelhallen",
-      "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null,
-      "completed": false
-    },
-    {
       "matchId": "75366",
       "matchNumber": "148128",
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=75366",
@@ -935,6 +922,19 @@
       "away": "Team Køge",
       "venue": "Rødovrehallen",
       "mapsUrl": null,
+      "score": null,
+      "completed": false
+    },
+    {
+      "matchId": "75368",
+      "matchNumber": "148130",
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=75368",
+      "date": "2027-03-05",
+      "time": "20:00",
+      "home": "VLI",
+      "away": "KSV",
+      "venue": "Kedelhallen",
+      "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
       "score": null,
       "completed": false
     },
