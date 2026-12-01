@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:40:00.737Z",
+  "updatedAt": "2026-12-01T19:57:43.822Z",
   "teams": [
     {
       "pos": 1,
@@ -21,20 +21,20 @@
     },
     {
       "pos": 3,
+      "name": "Amager Volley",
+      "k": 7,
+      "v": 5,
+      "t": 2,
+      "sets": "15-12",
+      "pts": 15
+    },
+    {
+      "pos": 4,
       "name": "VLI",
       "k": 6,
       "v": 3,
       "t": 3,
       "sets": "15-10",
-      "pts": 12
-    },
-    {
-      "pos": 4,
-      "name": "Amager Volley",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "12-12",
       "pts": 12
     },
     {
@@ -67,10 +67,10 @@
     {
       "pos": 8,
       "name": "Lynge Uggeløse",
-      "k": 5,
+      "k": 6,
       "v": 2,
-      "t": 3,
-      "sets": "7-10",
+      "t": 4,
+      "sets": "7-13",
       "pts": 6
     },
     {
@@ -493,8 +493,8 @@
       "away": "Amager Volley",
       "venue": "Lyngehallen",
       "mapsUrl": "https://maps.google.com/maps?q=Idr%C3%A6tsvej%2014%2C%203540%20Lynge",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "76280",
