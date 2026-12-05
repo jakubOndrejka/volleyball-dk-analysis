@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:29:11.774Z",
+  "updatedAt": "2026-12-05T19:21:14.742Z",
   "teams": [
     {
       "pos": 1,
@@ -12,21 +12,21 @@
     },
     {
       "pos": 2,
-      "name": "Frederiksberg Volley",
-      "k": 5,
-      "v": 5,
-      "t": 0,
-      "sets": "15-2",
-      "pts": 15
+      "name": "DTU Volley",
+      "k": 7,
+      "v": 6,
+      "t": 1,
+      "sets": "18-7",
+      "pts": 18
     },
     {
       "pos": 3,
-      "name": "DTU Volley",
+      "name": "Frederiksberg Volley",
       "k": 6,
       "v": 5,
       "t": 1,
-      "sets": "15-5",
-      "pts": 15
+      "sets": "17-5",
+      "pts": 16
     },
     {
       "pos": 4,
@@ -57,6 +57,15 @@
     },
     {
       "pos": 7,
+      "name": "Team Køge",
+      "k": 8,
+      "v": 2,
+      "t": 6,
+      "sets": "10-19",
+      "pts": 7
+    },
+    {
+      "pos": 8,
       "name": "Amager Volley.2",
       "k": 6,
       "v": 2,
@@ -65,21 +74,12 @@
       "pts": 6
     },
     {
-      "pos": 8,
-      "name": "Team Køge",
-      "k": 7,
-      "v": 1,
-      "t": 6,
-      "sets": "7-19",
-      "pts": 4
-    },
-    {
       "pos": 9,
       "name": "Hvidovre VK.2",
-      "k": 5,
+      "k": 6,
       "v": 1,
-      "t": 4,
-      "sets": "3-12",
+      "t": 5,
+      "sets": "3-15",
       "pts": 3
     },
     {
@@ -506,8 +506,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": null,
-      "completed": false
+      "score": "3-2",
+      "completed": true
     },
     {
       "matchId": "75362",
@@ -519,8 +519,8 @@
       "away": "Hvidovre VK.2",
       "venue": "Spar Nord Arena",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "75361",

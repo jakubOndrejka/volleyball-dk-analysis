@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-11-29T10:56:44.537Z",
+  "updatedAt": "2026-12-05T19:21:14.208Z",
   "teams": [
     {
       "pos": 1,
+      "name": "Hvidovre VK.2",
+      "k": 7,
+      "v": 5,
+      "t": 2,
+      "sets": "18-7",
+      "pts": 16
+    },
+    {
+      "pos": 2,
       "name": "KSV.4",
       "k": 7,
       "v": 5,
       "t": 2,
       "sets": "15-11",
       "pts": 15
-    },
-    {
-      "pos": 2,
-      "name": "Hvidovre VK.2",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "15-7",
-      "pts": 13
     },
     {
       "pos": 3,
@@ -40,10 +40,10 @@
     {
       "pos": 5,
       "name": "Hillerød G&I",
-      "k": 6,
+      "k": 7,
       "v": 4,
-      "t": 2,
-      "sets": "13-8",
+      "t": 3,
+      "sets": "13-11",
       "pts": 12
     },
     {
@@ -58,20 +58,20 @@
     {
       "pos": 7,
       "name": "Glostrup IC",
-      "k": 6,
+      "k": 7,
       "v": 2,
-      "t": 4,
-      "sets": "9-13",
+      "t": 5,
+      "sets": "9-16",
       "pts": 7
     },
     {
       "pos": 8,
       "name": "Taastrup IK",
-      "k": 5,
-      "v": 1,
+      "k": 6,
+      "v": 2,
       "t": 4,
-      "sets": "7-12",
-      "pts": 3
+      "sets": "10-12",
+      "pts": 6
     },
     {
       "pos": 9,
@@ -445,8 +445,8 @@
       "away": "Glostrup IC",
       "venue": "Taastrup Idrætscenter",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "76645",
@@ -458,8 +458,8 @@
       "away": "Hillerød G&I",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "76624",

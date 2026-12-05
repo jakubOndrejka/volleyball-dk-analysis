@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:40:01.729Z",
+  "updatedAt": "2026-12-05T19:21:15.004Z",
   "teams": [
     {
       "pos": 1,
@@ -21,6 +21,15 @@
     },
     {
       "pos": 3,
+      "name": "B1960",
+      "k": 7,
+      "v": 3,
+      "t": 4,
+      "sets": "15-12",
+      "pts": 11
+    },
+    {
+      "pos": 4,
       "name": "Grøndal EV",
       "k": 5,
       "v": 3,
@@ -29,7 +38,7 @@
       "pts": 9
     },
     {
-      "pos": 4,
+      "pos": 5,
       "name": "VK Næstved",
       "k": 5,
       "v": 3,
@@ -38,22 +47,13 @@
       "pts": 9
     },
     {
-      "pos": 5,
-      "name": "Amager Volley.3",
-      "k": 6,
-      "v": 3,
-      "t": 3,
-      "sets": "9-13",
-      "pts": 9
-    },
-    {
       "pos": 6,
-      "name": "B1960",
-      "k": 6,
-      "v": 2,
+      "name": "Amager Volley.3",
+      "k": 7,
+      "v": 3,
       "t": 4,
-      "sets": "12-12",
-      "pts": 8
+      "sets": "9-16",
+      "pts": 9
     },
     {
       "pos": 7,
@@ -432,8 +432,8 @@
       "away": "B1960",
       "venue": "Sundbyhal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "77405",

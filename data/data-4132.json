@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:40:01.829Z",
+  "updatedAt": "2026-12-05T19:21:15.066Z",
   "teams": [
     {
       "pos": 1,
@@ -13,11 +13,11 @@
     {
       "pos": 2,
       "name": "Hvidovre VK.4",
-      "k": 5,
-      "v": 4,
+      "k": 6,
+      "v": 5,
       "t": 1,
-      "sets": "14-4",
-      "pts": 13
+      "sets": "17-4",
+      "pts": 16
     },
     {
       "pos": 3,
@@ -31,19 +31,19 @@
     {
       "pos": 4,
       "name": "Glostrup IC.2",
-      "k": 5,
+      "k": 6,
       "v": 3,
-      "t": 2,
-      "sets": "12-9",
+      "t": 3,
+      "sets": "12-12",
       "pts": 10
     },
     {
       "pos": 5,
       "name": "Gentofte Volley.4",
-      "k": 6,
+      "k": 7,
       "v": 2,
-      "t": 4,
-      "sets": "10-14",
+      "t": 5,
+      "sets": "10-17",
       "pts": 7
     },
     {
@@ -67,11 +67,11 @@
     {
       "pos": 8,
       "name": "VK Holbæk.2",
-      "k": 5,
-      "v": 0,
+      "k": 6,
+      "v": 1,
       "t": 5,
-      "sets": "4-15",
-      "pts": 1
+      "sets": "7-15",
+      "pts": 4
     }
   ],
   "fixtures": [
@@ -384,8 +384,8 @@
       "away": "Gentofte Volley.4",
       "venue": "Bjergmarkshallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "77573",
@@ -397,8 +397,8 @@
       "away": "Glostrup IC.2",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "77640",
