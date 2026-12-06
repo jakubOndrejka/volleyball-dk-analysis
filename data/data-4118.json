@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:21:14.742Z",
+  "updatedAt": "2026-12-06T17:58:10.472Z",
   "teams": [
     {
       "pos": 1,
@@ -31,11 +31,11 @@
     {
       "pos": 4,
       "name": "Gentofte Volley.2",
-      "k": 6,
-      "v": 4,
+      "k": 7,
+      "v": 5,
       "t": 2,
-      "sets": "15-8",
-      "pts": 13
+      "sets": "18-8",
+      "pts": 16
     },
     {
       "pos": 5,
@@ -85,10 +85,10 @@
     {
       "pos": 10,
       "name": "Enghave VK",
-      "k": 6,
+      "k": 7,
       "v": 0,
-      "t": 6,
-      "sets": "1-18",
+      "t": 7,
+      "sets": "1-21",
       "pts": 0
     }
   ],
@@ -532,8 +532,8 @@
       "away": "Gentofte Volley.2",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "75366",

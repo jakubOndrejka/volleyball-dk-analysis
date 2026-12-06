@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:21:13.742Z",
+  "updatedAt": "2026-12-06T17:58:10.218Z",
   "teams": [
     {
       "pos": 1,
@@ -21,21 +21,21 @@
     },
     {
       "pos": 3,
+      "name": "Rosenlund Volley",
+      "k": 6,
+      "v": 5,
+      "t": 1,
+      "sets": "16-6",
+      "pts": 15
+    },
+    {
+      "pos": 4,
       "name": "Enghave VK",
       "k": 7,
       "v": 4,
       "t": 3,
       "sets": "16-12",
       "pts": 14
-    },
-    {
-      "pos": 4,
-      "name": "Rosenlund Volley",
-      "k": 5,
-      "v": 4,
-      "t": 1,
-      "sets": "13-6",
-      "pts": 12
     },
     {
       "pos": 5,
@@ -58,28 +58,28 @@
     {
       "pos": 7,
       "name": "Lyngby-Gladsaxe Volley.2",
-      "k": 6,
-      "v": 1,
+      "k": 7,
+      "v": 2,
       "t": 5,
-      "sets": "7-16",
-      "pts": 3
+      "sets": "10-16",
+      "pts": 6
     },
     {
       "pos": 8,
       "name": "Lyngby-Gladsaxe WC",
-      "k": 6,
+      "k": 7,
       "v": 1,
-      "t": 5,
-      "sets": "5-16",
+      "t": 6,
+      "sets": "5-19",
       "pts": 3
     },
     {
       "pos": 9,
       "name": "Brøndby VK Wildcard",
-      "k": 5,
+      "k": 6,
       "v": 0,
-      "t": 5,
-      "sets": "2-15",
+      "t": 6,
+      "sets": "2-18",
       "pts": 0
     }
   ],
@@ -471,8 +471,8 @@
       "away": "Rosenlund Volley",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "76181",
@@ -484,8 +484,8 @@
       "away": "Brøndby VK Wildcard",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "76184",

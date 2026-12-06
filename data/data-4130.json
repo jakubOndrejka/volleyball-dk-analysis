@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T19:21:15.004Z",
+  "updatedAt": "2026-12-06T17:58:10.591Z",
   "teams": [
     {
       "pos": 1,
       "name": "Gentofte Volley.3",
-      "k": 6,
+      "k": 7,
       "v": 5,
-      "t": 1,
-      "sets": "17-6",
+      "t": 2,
+      "sets": "18-9",
       "pts": 16
     },
     {
@@ -21,6 +21,15 @@
     },
     {
       "pos": 3,
+      "name": "VK Næstved",
+      "k": 6,
+      "v": 4,
+      "t": 2,
+      "sets": "12-9",
+      "pts": 12
+    },
+    {
+      "pos": 4,
       "name": "B1960",
       "k": 7,
       "v": 3,
@@ -29,25 +38,34 @@
       "pts": 11
     },
     {
-      "pos": 4,
-      "name": "Grøndal EV",
-      "k": 5,
-      "v": 3,
-      "t": 2,
-      "sets": "10-8",
-      "pts": 9
-    },
-    {
       "pos": 5,
-      "name": "VK Næstved",
-      "k": 5,
+      "name": "Aarby Volley",
+      "k": 6,
       "v": 3,
-      "t": 2,
-      "sets": "9-9",
-      "pts": 9
+      "t": 3,
+      "sets": "13-12",
+      "pts": 11
     },
     {
       "pos": 6,
+      "name": "Grøndal EV",
+      "k": 6,
+      "v": 3,
+      "t": 3,
+      "sets": "12-11",
+      "pts": 10
+    },
+    {
+      "pos": 7,
+      "name": "Hillerød G&I",
+      "k": 8,
+      "v": 3,
+      "t": 5,
+      "sets": "11-17",
+      "pts": 9
+    },
+    {
+      "pos": 8,
       "name": "Amager Volley.3",
       "k": 7,
       "v": 3,
@@ -56,31 +74,13 @@
       "pts": 9
     },
     {
-      "pos": 7,
-      "name": "Aarby Volley",
-      "k": 5,
-      "v": 2,
-      "t": 3,
-      "sets": "10-11",
-      "pts": 8
-    },
-    {
-      "pos": 8,
-      "name": "Farum-Holte.2",
-      "k": 5,
-      "v": 2,
-      "t": 3,
-      "sets": "8-12",
-      "pts": 7
-    },
-    {
       "pos": 9,
-      "name": "Hillerød G&I",
-      "k": 7,
+      "name": "Farum-Holte.2",
+      "k": 6,
       "v": 2,
-      "t": 5,
+      "t": 4,
       "sets": "8-15",
-      "pts": 6
+      "pts": 7
     }
   ],
   "fixtures": [
@@ -445,8 +445,8 @@
       "away": "Gentofte Volley.3",
       "venue": "Aarby Fritidscenter",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-1",
+      "completed": true
     },
     {
       "matchId": "77454",
@@ -458,8 +458,8 @@
       "away": "Farum-Holte.2",
       "venue": "Kobberbakkeskolen, afd. Sydby",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "77420",
@@ -471,8 +471,8 @@
       "away": "Hillerød G&I",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "2-3",
+      "completed": true
     },
     {
       "matchId": "77386",
