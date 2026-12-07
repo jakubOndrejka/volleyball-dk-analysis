@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:58:09.991Z",
+  "updatedAt": "2026-12-07T00:21:01.214Z",
   "teams": [
     {
       "pos": 1,
@@ -21,21 +21,21 @@
     },
     {
       "pos": 3,
+      "name": "VK Vestsjælland",
+      "k": 7,
+      "v": 5,
+      "t": 2,
+      "sets": "18-12",
+      "pts": 16
+    },
+    {
+      "pos": 4,
       "name": "KSV.4",
       "k": 7,
       "v": 5,
       "t": 2,
       "sets": "15-11",
       "pts": 15
-    },
-    {
-      "pos": 4,
-      "name": "VK Vestsjælland",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "15-10",
-      "pts": 13
     },
     {
       "pos": 5,
@@ -76,11 +76,11 @@
     {
       "pos": 9,
       "name": "Roskilde VK",
-      "k": 7,
+      "k": 8,
       "v": 1,
-      "t": 6,
-      "sets": "3-20",
-      "pts": 3
+      "t": 7,
+      "sets": "5-23",
+      "pts": 4
     }
   ],
   "fixtures": [
@@ -484,8 +484,8 @@
       "away": "Roskilde VK",
       "venue": "Korsørhallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-2",
+      "completed": true
     },
     {
       "matchId": "76628",
