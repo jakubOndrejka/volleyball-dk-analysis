@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:58:10.591Z",
+  "updatedAt": "2026-12-11T18:20:07.990Z",
   "teams": [
     {
       "pos": 1,
@@ -57,6 +57,15 @@
     },
     {
       "pos": 7,
+      "name": "Farum-Holte.2",
+      "k": 7,
+      "v": 3,
+      "t": 4,
+      "sets": "11-15",
+      "pts": 10
+    },
+    {
+      "pos": 8,
       "name": "Hillerød G&I",
       "k": 8,
       "v": 3,
@@ -65,22 +74,13 @@
       "pts": 9
     },
     {
-      "pos": 8,
-      "name": "Amager Volley.3",
-      "k": 7,
-      "v": 3,
-      "t": 4,
-      "sets": "9-16",
-      "pts": 9
-    },
-    {
       "pos": 9,
-      "name": "Farum-Holte.2",
-      "k": 6,
-      "v": 2,
-      "t": 4,
-      "sets": "8-15",
-      "pts": 7
+      "name": "Amager Volley.3",
+      "k": 8,
+      "v": 3,
+      "t": 5,
+      "sets": "9-19",
+      "pts": 9
     }
   ],
   "fixtures": [
@@ -497,8 +497,8 @@
       "away": "Amager Volley.3",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "77381",
