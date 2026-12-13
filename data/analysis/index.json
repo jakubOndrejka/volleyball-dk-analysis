@@ -12,14 +12,257 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77458",
       "status": "pending",
-      "nextCheckAt": "2026-12-12T10:57:21.798Z",
+      "nextCheckAt": "2026-12-13T03:04:15.575Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-12T09:57:21.798Z",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5
+    },
+    {
+      "id": "76184",
+      "leagueId": 4125,
+      "home": "Brøndby VK Wildcard",
+      "away": "Frederiksberg Volley",
+      "date": "2026-12-12",
+      "score": "0-3",
+      "matchNumber": "148946",
+      "bestOf": 5,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76184",
+      "status": "ready",
+      "nextCheckAt": "2026-12-13T08:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76184",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76184",
+        "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76184",
+        "sha256": "08e65314e9837f9dab3331d882bc17fc00473ee5c9b21718a8d73d4e0b934f55",
+        "check": "PDF checks + public point-history comparison"
+      },
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
+      "file": "matches/76184.json",
+      "reason": null,
+      "failures": 0,
+      "sets": 3,
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5,
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
+      "liberoVersion": 1
+    },
+    {
+      "id": "76188",
+      "leagueId": 4125,
+      "home": "VLI.2",
+      "away": "Rosenlund Volley",
+      "date": "2026-12-12",
+      "score": "1-3",
+      "matchNumber": "148950",
+      "bestOf": 5,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76188",
+      "status": "ready",
+      "nextCheckAt": "2026-12-13T08:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76188",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76188",
+        "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76188",
+        "sha256": "18a069ff5ac91d67ade96969da022bec5556e6da150710d476f969f13afd8f0e",
+        "check": "PDF checks + public point-history comparison"
+      },
+      "liberoNextCheckAt": null,
+      "file": "matches/76188.json",
+      "reason": null,
+      "failures": 0,
+      "sets": 4,
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5
+    },
+    {
+      "id": "76287",
+      "leagueId": 4128,
+      "home": "Lynge Uggeløse",
+      "away": "KSV.2",
+      "date": "2026-12-12",
+      "score": "2-3",
+      "matchNumber": "149049",
+      "bestOf": 5,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76287",
+      "status": "ready",
+      "nextCheckAt": "2026-12-13T08:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76287",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76287",
+        "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76287",
+        "sha256": "fb666bf10ef55629d8906843673a18e335fe57b712210185fe15ea66263e5490",
+        "check": "PDF checks + public point-history comparison"
+      },
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
+      "file": "matches/76287.json",
+      "reason": null,
+      "failures": 0,
+      "sets": 5,
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5,
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
+      "liberoVersion": 1
+    },
+    {
+      "id": "76288",
+      "leagueId": 4128,
+      "home": "VLI",
+      "away": "KSV",
+      "date": "2026-12-12",
+      "score": "1-3",
+      "matchNumber": "149050",
+      "bestOf": 5,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76288",
+      "status": "ready",
+      "nextCheckAt": "2026-12-13T08:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76288",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76288",
+        "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76288",
+        "sha256": "d6ee56938180dd306534d91c642a0659d5fb7ec145d59a5e9ec2b3df2c178b28",
+        "check": "PDF checks + public point-history comparison"
+      },
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
+      "file": "matches/76288.json",
+      "reason": null,
+      "failures": 0,
+      "sets": 4,
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5,
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
+      "liberoVersion": 1
+    },
+    {
+      "id": "77386",
+      "leagueId": 4130,
+      "home": "VK Næstved",
+      "away": "Aarby Volley",
+      "date": "2026-12-12",
+      "score": "3-0",
+      "matchNumber": "149960",
+      "bestOf": 5,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77386",
+      "status": "ready",
+      "nextCheckAt": "2026-12-13T08:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77386",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77386",
+        "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77386",
+        "sha256": "e4cc47373d4861324978fe9e0c0fd0550143e4c479ddaf397d9b68cbcd1480ac",
+        "check": "PDF checks + public point-history comparison"
+      },
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
+      "file": "matches/77386.json",
+      "reason": null,
+      "failures": 0,
+      "sets": 3,
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5,
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
+      "liberoVersion": 1
+    },
+    {
+      "id": "77644",
+      "leagueId": 4139,
+      "home": "Hvidovre VK.3",
+      "away": "Aarby Volley",
+      "date": "2026-12-12",
+      "score": "3-0",
+      "matchNumber": "150218",
+      "bestOf": 5,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77644",
+      "status": "ready",
+      "nextCheckAt": "2026-12-13T08:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77644",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77644",
+        "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77644",
+        "sha256": "6bd292c967efa70f7fe92cbaf57e1669ce9de875203afd5182d54c98a9a35193",
+        "check": "PDF checks + public point-history comparison"
+      },
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
+      "file": "matches/77644.json",
+      "reason": null,
+      "failures": 0,
+      "sets": 3,
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5,
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
+      "liberoVersion": 1
+    },
+    {
+      "id": "78070",
+      "leagueId": 4137,
+      "home": "Enghave VK",
+      "away": "KSV.2",
+      "date": "2026-12-12",
+      "score": "0-2",
+      "matchNumber": "150400",
+      "bestOf": 3,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78070",
+      "status": "ready",
+      "nextCheckAt": "2026-12-13T08:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78070",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78070",
+        "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78070",
+        "sha256": "0a6b3346f6027ff41f395477b91eac41521d3d72cd92557144e9d3bf57fe3768",
+        "check": "PDF checks + public point-history comparison"
+      },
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
+      "file": "matches/78070.json",
+      "reason": null,
+      "failures": 0,
+      "sets": 2,
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5,
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
+      "liberoVersion": 1
+    },
+    {
+      "id": "78071",
+      "leagueId": 4137,
+      "home": "Enghave VK",
+      "away": "Helsingør VK",
+      "date": "2026-12-12",
+      "score": "1-2",
+      "matchNumber": "150401",
+      "bestOf": 3,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78071",
+      "status": "review",
+      "nextCheckAt": "2026-12-13T04:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78071",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78071"
+      },
+      "failures": 1,
+      "reason": "A starting player is missing or unreadable.",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
+      "parserVersion": 5
+    },
+    {
+      "id": "78072",
+      "leagueId": 4137,
+      "home": "KSV.2",
+      "away": "Helsingør VK",
+      "date": "2026-12-12",
+      "score": "1-2",
+      "matchNumber": "150402",
+      "bestOf": 3,
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78072",
+      "status": "review",
+      "nextCheckAt": "2026-12-13T04:04:15.575Z",
+      "source": {
+        "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78072",
+        "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78072"
+      },
+      "failures": 1,
+      "reason": "A starting player is missing or unreadable.",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
       "parserVersion": 5
     },
     {
@@ -41,14 +284,14 @@
         "sha256": "db90d06c6c0e7db89b5c914670a24a779362c0870298e14ef430815d2f773f32",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75361.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -124,14 +367,14 @@
         "sha256": "4de688a8b545fc3d9f55fb9194f22085004f8154a4a595372a92840a13d2c997",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76279.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -153,14 +396,14 @@
         "sha256": "5f9908d15d3dd7249597c1c9868820c96c4e72cd5023f9f367b7ec7ac510b2d5",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76280.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -182,14 +425,14 @@
         "sha256": "3b7a754207565bd1ce749e0ad9f193d841656333096555637a3345c7244ef204",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76281.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -238,14 +481,14 @@
         "sha256": "cd8ae671dbe13dd2ec2d7b65f5269f987fb74f10a4cbc99e972f546c0e0d6896",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76624.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -267,14 +510,14 @@
         "sha256": "222dc4516f1551c9668f4683db28c1dc5d2e88ee707b55ef0da105dbeb6c9bb2",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77405.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -296,14 +539,14 @@
         "sha256": "fe8145c104635d520dcdee02f3a5db483f0583ed9992e16667895f80f58dab6f",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77420.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -325,14 +568,14 @@
         "sha256": "7442324b5d503c43fc3795f00815f79935c2a34011a8d44b48892eb25cb98cbc",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77454.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -354,14 +597,14 @@
         "sha256": "06163dc6d5093e20f42b42cc595e6c4f046e0aeba51b50fe5d5362eba984905f",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77684.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -383,14 +626,14 @@
         "sha256": "ba4ada264b1fbffec43e5c54abc7bffa0289fee3eb3cd8372e1c01ce253c32bd",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77710.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -412,14 +655,14 @@
         "sha256": "c8af63c6946570a6dfb769d23cb4eb4cb8a22c03b2e958c6caaaa2417c2c7272",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77715.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -433,14 +676,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77865",
       "status": "review",
-      "nextCheckAt": "2026-12-12T18:20:08.742Z",
+      "nextCheckAt": "2026-12-14T02:04:15.575Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77865",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77865"
       },
-      "failures": 7,
+      "failures": 8,
       "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-11T18:20:08.742Z",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
       "parserVersion": 5
     },
     {
@@ -462,14 +705,14 @@
         "sha256": "962f4c1b5100fe64ba14c0c5b32ff9dbf71018f2dece61ac61c85a0a345d9e15",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77866.json",
       "reason": null,
       "failures": 0,
       "sets": 2,
       "lastCheckedAt": "2026-12-06T17:58:11.401Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -510,14 +753,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77868",
       "status": "review",
-      "nextCheckAt": "2026-12-12T18:20:08.742Z",
+      "nextCheckAt": "2026-12-14T02:04:15.575Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77868",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77868"
       },
-      "failures": 7,
+      "failures": 8,
       "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-11T18:20:08.742Z",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
       "parserVersion": 5
     },
     {
@@ -566,14 +809,14 @@
         "sha256": "78eec9b9b5bbf9d37e517d9dec4bafb8690c933bb5b0be6ae06bc8c02645a035",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75362.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-05T19:21:15.779Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -595,14 +838,14 @@
         "sha256": "15f5ef448c81c59260cf5906c19034bb8621829a1f034cfbccdc5019a4daa53b",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76180.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-12-05T19:21:15.779Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -624,14 +867,14 @@
         "sha256": "056090d9e3ac2986626fb7b3a10e4c05982240d09f956b502bcef8573ca86a6a",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76621.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-05T19:21:15.779Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -653,14 +896,14 @@
         "sha256": "6cb6e1780b84a57604986871e50fe81b40320a814ddadebc5b698215e4a7ff51",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76645.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-05T19:21:15.779Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -682,14 +925,14 @@
         "sha256": "9e1897f1d901577b9a3c93969fffda8ae03888fa2cda26c432f7c8eecf7f99bf",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77373.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-05T19:21:15.779Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -711,14 +954,14 @@
         "sha256": "b7c94ad862b3b4adef69c75eaba0a965acb0213778fe8e8ec73c1bcde90ada1f",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77573.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-05T19:21:15.779Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -740,14 +983,14 @@
         "sha256": "d46f4e4b0dc2e20b8385d01b76a175243a1476e6332179fb49c646da3c9012d6",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77587.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-05T19:21:15.779Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -769,14 +1012,14 @@
         "sha256": "c634aa4a02c7ac3647c38e7d81efbc65a8b74360fad7230e3081d7ebc8224424",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76264.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T01:16:53.636Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -798,14 +1041,14 @@
         "sha256": "66ce330c5d57e548094d1576a6e38ccf9ef67cf97faaf1219179de7c78ffbac3",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75338.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T01:16:53.636Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -827,14 +1070,14 @@
         "sha256": "4db8217292b72ef10edbeecc5df390d10b40e1d7a8f76850c5ea83d4990b1c14",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75360.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-12-06T01:16:53.636Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -883,14 +1126,14 @@
         "sha256": "490dfe68c4e2439d31b759d6b85c26dba1162ec59ab6a248b8b9b34f78687442",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76177.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-29T20:40:02.391Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -912,14 +1155,14 @@
         "sha256": "37c5750c6fe1c7800d0bcdefa3cfaff96bac232a33341defeb5ef8f956e651bc",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76275.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-29T20:40:02.391Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -941,14 +1184,14 @@
         "sha256": "ffad2325f03ad56665e4aee45b698461029a4a1e1c115e107bcda749de92169c",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76633.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T10:56:45.750Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -970,14 +1213,14 @@
         "sha256": "84b307bc1cb867ead9c05ba3c5e5ed4bb617f37befb18626628a01b4024faf78",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77378.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-29T20:40:02.391Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -999,14 +1242,14 @@
         "sha256": "cd810909407c5c5d7afc0276cc4f6d61754b3ecbc8bf89774aafae997a1ac6d3",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77395.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T20:40:02.391Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1055,14 +1298,14 @@
         "sha256": "0828db5c21aa037cbde4e967fa5f38aaa7a0f8272236fcb786e0a9b072d84534",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77570.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-29T20:40:02.391Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1111,14 +1354,14 @@
         "sha256": "e415288dc71056093b8dfd0d9f87a4c565fc08670e2846d9f950eb6ef361dce9",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77660.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T20:40:02.391Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1230,14 +1473,14 @@
         "sha256": "0e2050bddca985403882fdf62d4c08191e853d7b343b8b402b9c5951da5f41c0",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76178.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T10:56:45.750Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1259,14 +1502,14 @@
         "sha256": "bf2423aaea165778d609f599de91d9d16d38016a4a0921fdad36fd2f75cf3747",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76258.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T10:56:45.750Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1288,14 +1531,14 @@
         "sha256": "8179f40edc2d9f7d4967f8506a3e58e394da53d0cfc882917d3e8ad4dd588f9b",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76632.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-29T10:56:45.750Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1317,14 +1560,14 @@
         "sha256": "8f3154d7e74aa78af333953d1ad5064e64a7d316e211236f1c3d8a60eab3fe74",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77421.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T10:56:45.750Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1346,14 +1589,14 @@
         "sha256": "df05e5dc88efbb56e8f69d193ab26b5806ea8d81bed8c1711600b9e3c780a189",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77459.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T10:56:45.750Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1402,14 +1645,14 @@
         "sha256": "7a637d8e184b8b755c8c8aba8aee199a968d4eb440c8707cd9bafe7de036779b",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77661.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-29T12:08:13.320Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1431,14 +1674,14 @@
         "sha256": "a72c4b9fcca5b8bdb04aca3e82ce085034a53ba63e7976bec27fa82d928fbd53",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75353.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-29T12:08:13.320Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1481,14 +1724,14 @@
         "sha256": "df59ae0ddf1fb72b56782a1e482e3dd2e7c9527854d805499e9a0447ec838794",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75358.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-29T12:08:13.320Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1510,14 +1753,14 @@
         "sha256": "bfb731feac6c2253bcfe50af85a8df38e0327169cdc20ec887fae8ed82f0388a",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76172.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-29T12:08:13.320Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1566,14 +1809,14 @@
         "sha256": "e2e36ab01805dd8fa6bca0cea602866ff80605f9bc6b4dd71e628feb3aac2c42",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76274.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-29T12:08:13.320Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1622,14 +1865,14 @@
         "sha256": "e56c02f1456e0b611932a99c59c3b52fb5ee7d9882589267328ee1ae9a76b913",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76277.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-29T12:08:13.320Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1705,14 +1948,14 @@
         "sha256": "fe503f7af7762cba66548a1aea738eb86f3fa6374876c1245919552c88a88f8c",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76642.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-28T05:01:26.721Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1761,14 +2004,14 @@
         "sha256": "56eb68f190fafe2a0cb2d57e9b3c267b50c0a4756a5fbc3f81783d5c0236a652",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77401.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-28T05:01:26.721Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1790,14 +2033,14 @@
         "sha256": "7e9d6d163c115bc1bbb923d02fa2b5d597f14368200494fcc69848fcabc09081",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77448.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-22T13:36:04.406Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1846,14 +2089,14 @@
         "sha256": "df17ec06091992902e9621b8d542a247903b1bcf8c3ae008e2628aa6991c57cd",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77554.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-22T21:19:20.157Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1875,14 +2118,14 @@
         "sha256": "41852bb85be12c69b86d459a9acb90e728e731009e17ee7ed323f56b93846c20",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77657.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-22T21:19:20.157Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1896,14 +2139,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77681",
       "status": "pending",
-      "nextCheckAt": "2026-12-12T10:57:21.798Z",
+      "nextCheckAt": "2026-12-13T03:04:15.575Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-12T09:57:21.798Z",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
       "parserVersion": 5
     },
     {
@@ -1952,14 +2195,14 @@
         "sha256": "ea16e2d3e9ef6a04249082dcec0da6305faa5da0dfb60e64f2624a74b2d92205",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75357.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-22T13:43:17.207Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -1981,14 +2224,14 @@
         "sha256": "eef44a4942b71eabd23aa4444239646b05eda0a7eb6619ff71334685980d092d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77556.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-22T13:43:17.207Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2064,14 +2307,14 @@
         "sha256": "bfb7f7b97aa83645f1719a6ac983716211e6754205a2c1b4bc04f25244db6a97",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75373.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-22T00:24:12.095Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2166,14 +2409,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77383",
       "status": "pending",
-      "nextCheckAt": "2026-12-12T10:57:21.798Z",
+      "nextCheckAt": "2026-12-13T03:04:15.575Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-12T09:57:21.798Z",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
       "parserVersion": 5
     },
     {
@@ -2195,14 +2438,14 @@
         "sha256": "cc78b1f3b1ad9400dfce4ec7dde6b69441b90119545327362dead2f38b75ee43",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77430.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-22T00:24:12.095Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2501,14 +2744,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78059",
       "status": "review",
-      "nextCheckAt": "2026-12-12T18:20:08.742Z",
+      "nextCheckAt": "2026-12-14T02:04:15.575Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78059",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78059"
       },
-      "failures": 24,
+      "failures": 25,
       "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-11T18:20:08.742Z",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
       "parserVersion": 5
     },
     {
@@ -2584,14 +2827,14 @@
         "sha256": "1ff066e39179eea787f20f889dd83ecf34b312f1cf148508b0dda6ad6246b893",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77853.json",
       "reason": null,
       "failures": 0,
       "sets": 2,
       "lastCheckedAt": "2026-11-22T15:43:01.688Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2613,14 +2856,14 @@
         "sha256": "47caad545244e37feac1f5e3ec0bfab1b52a2a8c5e107720f0f523f87acb96bd",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77854.json",
       "reason": null,
       "failures": 0,
       "sets": 2,
       "lastCheckedAt": "2026-11-22T15:43:01.688Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2642,14 +2885,14 @@
         "sha256": "ea7e3b34bbd10b0e61e447d9c9313421f359391dd43d5ce697e652ada1683ebf",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77855.json",
       "reason": null,
       "failures": 0,
       "sets": 2,
       "lastCheckedAt": "2026-11-22T15:43:01.688Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2663,14 +2906,14 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77856",
       "status": "review",
-      "nextCheckAt": "2026-12-12T18:20:08.742Z",
+      "nextCheckAt": "2026-12-14T02:04:15.575Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77856",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77856"
       },
-      "failures": 23,
+      "failures": 24,
       "reason": "Missing or out-of-order service endpoint.",
-      "lastCheckedAt": "2026-12-11T18:20:08.742Z",
+      "lastCheckedAt": "2026-12-13T02:04:15.575Z",
       "parserVersion": 5
     },
     {
@@ -2692,14 +2935,14 @@
         "sha256": "07d8ffe864528b32e87d7eddc3e5c51f12b1a8c1207aa92cf2dc9d1d1e7f3bb8",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75334.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-22T15:43:01.688Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2721,14 +2964,14 @@
         "sha256": "dbbb316edb276d8f45f331e96846e80c4185ba6af8bb312b14baddf65ae0e406",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77445.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-15T14:51:31.727Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2750,14 +2993,14 @@
         "sha256": "b1cf5aaedaa29be4c9c8a60b9bdab0df65cebb7d4946eaf8d2142dafbea4ea9e",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75351.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-15T07:15:35.020Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2800,14 +3043,14 @@
         "sha256": "b570c357b32b1a6a4617efccaedc40f01efe1ca4ea71b60a7630c200e9c2f646",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76271.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-15T07:15:35.020Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2883,14 +3126,14 @@
         "sha256": "1b13f5ac99c54c96654d892b429a4b93b3aa7946311e03ae72489e1603b17379",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76679.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-15T07:15:35.020Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -2966,14 +3209,14 @@
         "sha256": "aca5263a3c583b12100b24dcf4926f8671026ed917d23c73b46cba04dffbf381",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77398.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-15T14:51:31.727Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3049,14 +3292,14 @@
         "sha256": "7cf76cb688fdd827695b109f857cb629e85bf9db5fbc8758706b92e9861008ff",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77671.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-14T20:46:56.248Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3078,14 +3321,14 @@
         "sha256": "818874645b5677ffddd69d1ffe4861eec3dc6838cfb1bb57afcc14433c6ed7a4",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75349.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-14T02:30:12.014Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3107,14 +3350,14 @@
         "sha256": "87ccba7a0b2ccf52193cf86c036970343785a0a9996f26ad86ee105bd702d8e1",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75350.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-14T02:30:12.014Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3136,14 +3379,14 @@
         "sha256": "2e504719b025064bd930dc8ddb474706ad484fe52e116f5598083d4df6bb71b7",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75352.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-14T02:30:12.014Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3186,14 +3429,14 @@
         "sha256": "385e4d446d6003bbffac88a87acd2ab38a3abf66237d3a08114e183503297770",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76166.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-14T02:30:12.014Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3236,14 +3479,14 @@
         "sha256": "eb0a5ab3a83a7155f232b56131437cfeb508fb935f2e243258917ac92fac4cc2",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76270.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-14T02:30:12.014Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3292,14 +3535,14 @@
         "sha256": "e5ac58740be1f3540100c296f3ab541b4d2c3a6a558c108270749a7fe7ba7d8a",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76610.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-14T20:46:56.248Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3321,14 +3564,14 @@
         "sha256": "f943c1f6d91ea6ac2d1f2384869d709702b2171bfdf2e853d4b82d29798019df",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77583.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-14T20:46:56.248Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3425,14 +3668,14 @@
         "sha256": "60c21a44d19313cf4ec46bacc70ff973b9cab8aa6b6302b57fc1a3f3dbd3829d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75344.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-08T00:00:34.488Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3508,14 +3751,14 @@
         "sha256": "a003598a7cbb51b3c5169e21faa9ce8442bccea5028051e31e118eccde38428a",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76160.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-14T20:46:56.248Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3564,14 +3807,14 @@
         "sha256": "4c778e0f7a9fedcdf316669d570baa2fdee121bb28b5ed39c4f3e801fc78a73b",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76163.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-07T10:27:44.730Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3593,14 +3836,14 @@
         "sha256": "edaf69ef687ea538df08d9ebcd5e2b51a32536631b0670da08a5053cd41a6164",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76266.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-07T10:27:44.730Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3676,14 +3919,14 @@
         "sha256": "befd2cdc3594cc27acb527f6d8027f51ad20aad59ed1a335f95bad8352e8747d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76615.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-07T10:27:44.730Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3705,14 +3948,14 @@
         "sha256": "849b81659026b22cd3b93a2c51cd8797b6e8c9b0137e85829a8002e1e9c0db58",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76627.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-07T10:27:44.730Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3734,14 +3977,14 @@
         "sha256": "23d5794901a9e7928fed93ef8ae5be33f5522e19740ace839fb33e83cb94e737",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77433.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-11-07T10:27:44.730Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3763,14 +4006,14 @@
         "sha256": "45808dc555824f8c8b56103892d8a0dbdc133d57d9a75bd41b994ad4091e8940",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77434.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-07T03:15:31.144Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -3990,14 +4233,14 @@
         "sha256": "1c34267f8aafae41227b6a9eb28afadc512bfcfaf8c8570ddf381afce98fc613",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/78052.json",
       "reason": null,
       "failures": 0,
       "sets": 2,
       "lastCheckedAt": "2026-11-01T21:14:41.300Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4094,14 +4337,14 @@
         "sha256": "f719792148a09d4f372c1b613898a6484f856d63c448ae7c30cf8e5a19f9b985",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76643.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-01T21:14:41.300Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4150,14 +4393,14 @@
         "sha256": "7ea2785053b6ecace19f4701b100434fe439b551866b33f14cc5d40307ee4ff7",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77692.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-11-01T09:47:38.526Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4233,14 +4476,14 @@
         "sha256": "2325fcc4bbc15367128a800b80369bc0272a62c84f9f1e13da737692e597dc1e",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/78044.json",
       "reason": null,
       "failures": 0,
       "sets": 2,
       "lastCheckedAt": "2026-11-01T09:47:38.526Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4283,14 +4526,14 @@
         "sha256": "6ffb753d076a4fd7d3a5e6838545d5966461bb7cb7e4f86ea29ac29aabd5dc40",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76161.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-11-01T09:47:38.526Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4387,14 +4630,14 @@
         "sha256": "45bb4b2ba81b2b4207119ac1b5536b2b73e7a41400507da40ef3afea08722aff",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75340.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-31T22:52:11.835Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4416,14 +4659,14 @@
         "sha256": "230c6eb0a6b57dbf80e567fcb70b9d4626e646d17ffdaeb242af4dbe3b96914d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75341.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-31T22:52:11.835Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4472,14 +4715,14 @@
         "sha256": "a1e16b1d11d9dcfb0a96363bd33cdf89dddc734d950450ecd55d730871c13649",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76259.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-31T14:49:23.551Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4555,14 +4798,14 @@
         "sha256": "742915e2089892ea531052b99a41fde497f1bfe1f58604391fb0a00126a22b90",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76263.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-31T19:21:47.284Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4611,14 +4854,14 @@
         "sha256": "d3e92b3d4d0089494e2ade1570e3650868ff6532a5c1ff9d284bb147bf54a055",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76613.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-31T19:21:47.284Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4777,14 +5020,14 @@
         "sha256": "d970522a10711e9111b4f5b1dbea6e4dba05100f0bd476138b84238d0cc9ba54",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77567.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4806,14 +5049,14 @@
         "sha256": "d33ac85c4772262b78ee25b9e5e9015ee143459351f5a57bc2d7757932a96159",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77617.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4835,14 +5078,14 @@
         "sha256": "0b4b65f2fc52331586ab779a578cc42b20e9b0d8205bdf489f579a0c6726b992",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77631.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4864,14 +5107,14 @@
         "sha256": "9fb1b0f4af7e37b90a983e9bdc01cd332f01c47a81af99b8c49bd54fd8d5d0bd",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77707.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -4893,14 +5136,14 @@
         "sha256": "60abc7574ac93329cbfc403abb81e0ab5a50164380aca204e524ccbd3c4c9313",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77708.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -5003,14 +5246,14 @@
         "sha256": "ae3f68274b2e5320a0d294fe2f0cec1c0a32c8ec27778f53023daac58985367b",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76158.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -5032,14 +5275,14 @@
         "sha256": "f7a926712e7290a4d1136b0ee6836e3b3330963344003ee19b4a7341d6212207",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/77619.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -5088,14 +5331,14 @@
         "sha256": "dc9782630b96e333ce6a61fc53cb71caa30054b0c31ba3dbdcc690b6b46f9e57",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76250.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -5171,14 +5414,14 @@
         "sha256": "f8ede29c0223ce9d74d1933bed556b556bb79b5b7c40b6003ca75bc52f11fa2d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/76283.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -5221,14 +5464,14 @@
         "sha256": "24c2664153fbbcfa1daa20c396f16fad203fde8148fb15ab2ec6e9b20c48a479",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-12T15:57:40.332Z",
+      "liberoNextCheckAt": "2026-12-13T08:04:36.450Z",
       "file": "matches/75335.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-12T09:57:40.332Z",
+      "liberoLastCheckedAt": "2026-12-13T02:04:36.450Z",
       "liberoVersion": 1
     },
     {
@@ -7304,5 +7547,5 @@
       "liberoNextCheckAt": "2026-12-06T07:17:12.761Z"
     }
   ],
-  "lastCheckedAt": "2026-12-12T09:57:21.798Z"
+  "lastCheckedAt": "2026-12-13T02:04:15.575Z"
 }
