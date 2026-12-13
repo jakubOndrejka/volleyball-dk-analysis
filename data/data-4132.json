@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:21:15.066Z",
+  "updatedAt": "2026-12-13T16:09:05.981Z",
   "teams": [
     {
       "pos": 1,
@@ -22,11 +22,11 @@
     {
       "pos": 3,
       "name": "Kanalbyens IF",
-      "k": 6,
+      "k": 7,
       "v": 4,
-      "t": 2,
-      "sets": "15-12",
-      "pts": 13
+      "t": 3,
+      "sets": "17-15",
+      "pts": 14
     },
     {
       "pos": 4,
@@ -39,21 +39,21 @@
     },
     {
       "pos": 5,
+      "name": "VLI.4",
+      "k": 7,
+      "v": 3,
+      "t": 4,
+      "sets": "10-15",
+      "pts": 9
+    },
+    {
+      "pos": 6,
       "name": "Gentofte Volley.4",
       "k": 7,
       "v": 2,
       "t": 5,
       "sets": "10-17",
       "pts": 7
-    },
-    {
-      "pos": 6,
-      "name": "VLI.4",
-      "k": 6,
-      "v": 2,
-      "t": 4,
-      "sets": "7-13",
-      "pts": 6
     },
     {
       "pos": 7,
@@ -410,8 +410,8 @@
       "away": "Kanalbyens IF",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null,
-      "completed": false
+      "score": "3-2",
+      "completed": true
     },
     {
       "matchId": "77585",

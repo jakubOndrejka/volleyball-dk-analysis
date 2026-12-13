@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-13T02:04:15.332Z",
+  "updatedAt": "2026-12-13T16:09:06.350Z",
   "teams": [
     {
       "pos": 1,
+      "name": "Pan Volley",
+      "k": 8,
+      "v": 6,
+      "t": 2,
+      "sets": "12-7",
+      "pts": 12
+    },
+    {
+      "pos": 2,
       "name": "KSV.2",
       "k": 8,
       "v": 5,
@@ -11,21 +20,12 @@
       "pts": 10
     },
     {
-      "pos": 2,
+      "pos": 3,
       "name": "Helsingør VK",
       "k": 6,
       "v": 4,
       "t": 2,
       "sets": "9-6",
-      "pts": 8
-    },
-    {
-      "pos": 3,
-      "name": "Pan Volley",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "8-7",
       "pts": 8
     },
     {
@@ -57,39 +57,39 @@
     },
     {
       "pos": 7,
-      "name": "Grøndal EV.2",
-      "k": 4,
+      "name": "Grøndal EV.3",
+      "k": 6,
       "v": 2,
-      "t": 2,
-      "sets": "5-4",
+      "t": 4,
+      "sets": "7-8",
       "pts": 4
     },
     {
       "pos": 8,
-      "name": "Amager VK.2",
+      "name": "Grøndal EV.2",
       "k": 6,
       "v": 2,
       "t": 4,
-      "sets": "4-9",
+      "sets": "5-8",
       "pts": 4
     },
     {
       "pos": 9,
+      "name": "Amager VK.2",
+      "k": 8,
+      "v": 2,
+      "t": 6,
+      "sets": "4-13",
+      "pts": 4
+    },
+    {
+      "pos": 10,
       "name": "DTU Volley.2",
       "k": 2,
       "v": 1,
       "t": 1,
       "sets": "2-2",
       "pts": 2
-    },
-    {
-      "pos": 10,
-      "name": "Grøndal EV.3",
-      "k": 4,
-      "v": 0,
-      "t": 4,
-      "sets": "3-8",
-      "pts": 0
     }
   ],
   "fixtures": [
@@ -493,8 +493,8 @@
       "away": "Grøndal EV.3",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "0-2",
+      "completed": true
     },
     {
       "matchId": "78068",
@@ -532,8 +532,8 @@
       "away": "Pan Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "0-2",
+      "completed": true
     },
     {
       "matchId": "78065",
@@ -545,8 +545,8 @@
       "away": "Grøndal EV.2",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "2-0",
+      "completed": true
     },
     {
       "matchId": "78067",
@@ -571,8 +571,8 @@
       "away": "Pan Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "0-2",
+      "completed": true
     },
     {
       "matchId": "78078",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:04:14.509Z",
+  "updatedAt": "2026-12-13T16:09:05.223Z",
   "teams": [
     {
       "pos": 1,
@@ -21,21 +21,21 @@
     },
     {
       "pos": 3,
+      "name": "Enghave VK",
+      "k": 8,
+      "v": 5,
+      "t": 3,
+      "sets": "19-12",
+      "pts": 17
+    },
+    {
+      "pos": 4,
       "name": "KSV.3",
       "k": 8,
       "v": 5,
       "t": 3,
       "sets": "17-13",
       "pts": 16
-    },
-    {
-      "pos": 4,
-      "name": "Enghave VK",
-      "k": 7,
-      "v": 4,
-      "t": 3,
-      "sets": "16-12",
-      "pts": 14
     },
     {
       "pos": 5,
@@ -67,10 +67,10 @@
     {
       "pos": 8,
       "name": "Lyngby-Gladsaxe WC",
-      "k": 7,
+      "k": 8,
       "v": 1,
-      "t": 6,
-      "sets": "5-19",
+      "t": 7,
+      "sets": "5-22",
       "pts": 3
     },
     {
@@ -523,8 +523,8 @@
       "away": "Lyngby-Gladsaxe WC",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-0",
+      "completed": true
     },
     {
       "matchId": "76191",

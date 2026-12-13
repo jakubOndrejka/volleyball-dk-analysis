@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T02:04:14.860Z",
+  "updatedAt": "2026-12-13T16:09:05.783Z",
   "teams": [
     {
       "pos": 1,
       "name": "Gentofte Volley.3",
-      "k": 7,
-      "v": 5,
+      "k": 8,
+      "v": 6,
       "t": 2,
-      "sets": "18-9",
-      "pts": 16
+      "sets": "21-9",
+      "pts": 19
     },
     {
       "pos": 2,
@@ -22,10 +22,10 @@
     {
       "pos": 3,
       "name": "KSV.2",
-      "k": 7,
+      "k": 8,
       "v": 4,
-      "t": 3,
-      "sets": "14-11",
+      "t": 4,
+      "sets": "14-14",
       "pts": 13
     },
     {
@@ -510,8 +510,8 @@
       "away": "Gentofte Volley.3",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "0-3",
+      "completed": true
     },
     {
       "matchId": "77404",
