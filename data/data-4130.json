@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:09:05.783Z",
+  "updatedAt": "2026-12-14T06:30:30.186Z",
   "teams": [
     {
       "pos": 1,
@@ -21,6 +21,15 @@
     },
     {
       "pos": 3,
+      "name": "B1960",
+      "k": 8,
+      "v": 4,
+      "t": 4,
+      "sets": "18-14",
+      "pts": 14
+    },
+    {
+      "pos": 4,
       "name": "KSV.2",
       "k": 8,
       "v": 4,
@@ -29,31 +38,22 @@
       "pts": 13
     },
     {
-      "pos": 4,
-      "name": "B1960",
+      "pos": 5,
+      "name": "Grøndal EV",
       "k": 7,
       "v": 3,
       "t": 4,
-      "sets": "15-12",
+      "sets": "14-14",
       "pts": 11
     },
     {
-      "pos": 5,
+      "pos": 6,
       "name": "Aarby Volley",
       "k": 7,
       "v": 3,
       "t": 4,
       "sets": "13-15",
       "pts": 11
-    },
-    {
-      "pos": 6,
-      "name": "Grøndal EV",
-      "k": 6,
-      "v": 3,
-      "t": 3,
-      "sets": "12-11",
-      "pts": 10
     },
     {
       "pos": 7,
@@ -523,8 +523,8 @@
       "away": "Grøndal EV",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": null,
-      "completed": false
+      "score": "3-2",
+      "completed": true
     },
     {
       "matchId": "77374",
