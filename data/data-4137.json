@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:09:06.350Z",
+  "updatedAt": "2026-12-15T02:51:54.727Z",
   "teams": [
     {
       "pos": 1,
@@ -39,6 +39,15 @@
     },
     {
       "pos": 5,
+      "name": "Grøndal EV.2",
+      "k": 6,
+      "v": 3,
+      "t": 3,
+      "sets": "7-6",
+      "pts": 6
+    },
+    {
+      "pos": 6,
       "name": "Farum-Holte.2",
       "k": 6,
       "v": 3,
@@ -47,7 +56,7 @@
       "pts": 6
     },
     {
-      "pos": 6,
+      "pos": 7,
       "name": "Enghave VK",
       "k": 6,
       "v": 3,
@@ -56,25 +65,7 @@
       "pts": 6
     },
     {
-      "pos": 7,
-      "name": "Grøndal EV.3",
-      "k": 6,
-      "v": 2,
-      "t": 4,
-      "sets": "7-8",
-      "pts": 4
-    },
-    {
       "pos": 8,
-      "name": "Grøndal EV.2",
-      "k": 6,
-      "v": 2,
-      "t": 4,
-      "sets": "5-8",
-      "pts": 4
-    },
-    {
-      "pos": 9,
       "name": "Amager VK.2",
       "k": 8,
       "v": 2,
@@ -83,12 +74,21 @@
       "pts": 4
     },
     {
-      "pos": 10,
+      "pos": 9,
       "name": "DTU Volley.2",
       "k": 2,
       "v": 1,
       "t": 1,
       "sets": "2-2",
+      "pts": 2
+    },
+    {
+      "pos": 10,
+      "name": "Grøndal EV.3",
+      "k": 6,
+      "v": 1,
+      "t": 5,
+      "sets": "5-10",
       "pts": 2
     }
   ],
@@ -545,7 +545,7 @@
       "away": "Grøndal EV.2",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "2-0",
+      "score": "0-2",
       "completed": true
     },
     {
