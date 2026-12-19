@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:30:30.186Z",
+  "updatedAt": "2026-12-19T19:52:33.990Z",
   "teams": [
     {
       "pos": 1,
@@ -39,6 +39,15 @@
     },
     {
       "pos": 5,
+      "name": "Farum-Holte.2",
+      "k": 8,
+      "v": 4,
+      "t": 4,
+      "sets": "14-16",
+      "pts": 13
+    },
+    {
+      "pos": 6,
       "name": "Grøndal EV",
       "k": 7,
       "v": 3,
@@ -47,22 +56,13 @@
       "pts": 11
     },
     {
-      "pos": 6,
-      "name": "Aarby Volley",
-      "k": 7,
-      "v": 3,
-      "t": 4,
-      "sets": "13-15",
-      "pts": 11
-    },
-    {
       "pos": 7,
-      "name": "Farum-Holte.2",
-      "k": 7,
+      "name": "Aarby Volley",
+      "k": 8,
       "v": 3,
-      "t": 4,
-      "sets": "11-15",
-      "pts": 10
+      "t": 5,
+      "sets": "14-18",
+      "pts": 11
     },
     {
       "pos": 8,
@@ -536,8 +536,8 @@
       "away": "Aarby Volley",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": null,
-      "completed": false
+      "score": "3-1",
+      "completed": true
     },
     {
       "matchId": "77418",
