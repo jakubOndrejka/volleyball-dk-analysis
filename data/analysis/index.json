@@ -47,7 +47,7 @@
         "sha256": "fdc3597eb59b3b0cf18e5195fc541201374c89a85ad9c39d8bcc42ba3ddece23",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/75365.json",
       "reason": null,
       "failures": 0,
@@ -55,7 +55,8 @@
       "lastCheckedAt": "2026-12-18T20:36:08.977Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "75367",
@@ -76,7 +77,7 @@
         "sha256": "41346fd625775345771a8afc80c28fc41777a94f5a6088a3016d83a3764c94c8",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/75367.json",
       "reason": null,
       "failures": 0,
@@ -84,7 +85,8 @@
       "lastCheckedAt": "2026-12-18T20:36:08.977Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76187",
@@ -132,7 +134,7 @@
         "sha256": "494cd92d38373b73eb41a0cf487544f73c91531b82d1c4bb60174852266dc92c",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76284.json",
       "reason": null,
       "failures": 0,
@@ -140,7 +142,8 @@
       "lastCheckedAt": "2026-12-18T20:36:08.977Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76285",
@@ -161,7 +164,7 @@
         "sha256": "4f0eb6c84f7d8049bae8f8172660aa219e12c2b5155da26c9e61ac0b34aae2de",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76285.json",
       "reason": null,
       "failures": 0,
@@ -169,7 +172,8 @@
       "lastCheckedAt": "2026-12-18T20:36:08.977Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76628",
@@ -190,7 +194,7 @@
         "sha256": "6d5bd76ed7fee003725fef78aeec7b4f6de53fe373968fe1693accaa864d763f",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76628.json",
       "reason": null,
       "failures": 0,
@@ -198,7 +202,8 @@
       "lastCheckedAt": "2026-12-18T20:36:08.977Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76636",
@@ -219,7 +224,7 @@
         "sha256": "1a125e5b4af280dd524c523bd5f628045374fead6a9327e6a9bea34e35d31abe",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76636.json",
       "reason": null,
       "failures": 0,
@@ -227,7 +232,8 @@
       "lastCheckedAt": "2026-12-18T20:36:08.977Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76647",
@@ -248,7 +254,7 @@
         "sha256": "f8baef0f57e5d95146ed0ce9f22c825698fd0afdc48ad6922efd37788b532342",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76647.json",
       "reason": null,
       "failures": 0,
@@ -256,7 +262,8 @@
       "lastCheckedAt": "2026-12-18T20:36:08.977Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76649",
@@ -354,14 +361,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77458",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T00:56:29.248Z",
+      "nextCheckAt": "2026-12-19T07:24:56.597Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
-      "reason": "Waiting for a published scorecard and roster PDF.",
-      "failures": 0,
-      "lastCheckedAt": "2026-12-18T23:56:29.248Z",
+      "reason": "fetch failed",
+      "failures": 1,
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -1295,15 +1302,15 @@
       "matchNumber": "150327",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77865",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77865",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77865"
       },
-      "failures": 12,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 13,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -1372,15 +1379,15 @@
       "matchNumber": "150330",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77868",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77868",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77868"
       },
-      "failures": 12,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 13,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -1994,15 +2001,15 @@
       "matchNumber": "150323",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77861",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77861",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77861"
       },
-      "failures": 17,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 18,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -2042,15 +2049,15 @@
       "matchNumber": "150325",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77863",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77863",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77863"
       },
-      "failures": 17,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 18,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -2063,15 +2070,15 @@
       "matchNumber": "150326",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77864",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77864",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77864"
       },
-      "failures": 17,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 18,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -2314,15 +2321,15 @@
       "matchNumber": "148116",
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=75354",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=75354",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=75354"
       },
-      "failures": 24,
-      "reason": "Sanctions entered on scoresheet: review required before attributing points to serves.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 25,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -2759,14 +2766,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77681",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T00:56:29.248Z",
+      "nextCheckAt": "2026-12-19T07:24:56.597Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
-      "reason": "Waiting for a published scorecard and roster PDF.",
-      "failures": 0,
-      "lastCheckedAt": "2026-12-18T23:56:29.248Z",
+      "reason": "fetch failed",
+      "failures": 1,
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -3029,14 +3036,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77383",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T00:56:29.248Z",
+      "nextCheckAt": "2026-12-19T07:24:56.597Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
-      "reason": "Waiting for a published scorecard and roster PDF.",
-      "failures": 0,
-      "lastCheckedAt": "2026-12-18T23:56:29.248Z",
+      "reason": "fetch failed",
+      "failures": 1,
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -4674,14 +4681,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77700",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T00:56:29.248Z",
+      "nextCheckAt": "2026-12-19T07:24:56.597Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
-      "reason": "Waiting for a published scorecard and roster PDF.",
-      "failures": 0,
-      "lastCheckedAt": "2026-12-18T23:56:29.248Z",
+      "reason": "fetch failed",
+      "failures": 1,
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -4823,15 +4830,15 @@
       "matchNumber": "150381",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78051",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78051",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78051"
       },
-      "failures": 40,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 41,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -4873,15 +4880,15 @@
       "matchNumber": "148107",
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=75345",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=75345",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=75345"
       },
-      "failures": 40,
-      "reason": "Substitution creates a duplicate player.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 41,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -5116,15 +5123,15 @@
       "matchNumber": "150375",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78045",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78045",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78045"
       },
-      "failures": 40,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 41,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -5335,7 +5342,7 @@
         "sha256": "a1e16b1d11d9dcfb0a96363bd33cdf89dddc734d950450ecd55d730871c13649",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76259.json",
       "reason": null,
       "failures": 0,
@@ -5343,7 +5350,8 @@
       "lastCheckedAt": "2026-10-31T14:49:23.551Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76260",
@@ -5418,7 +5426,7 @@
         "sha256": "742915e2089892ea531052b99a41fde497f1bfe1f58604391fb0a00126a22b90",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76263.json",
       "reason": null,
       "failures": 0,
@@ -5426,7 +5434,8 @@
       "lastCheckedAt": "2026-10-31T19:21:47.284Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76612",
@@ -5474,7 +5483,7 @@
         "sha256": "d3e92b3d4d0089494e2ade1570e3650868ff6532a5c1ff9d284bb147bf54a055",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76613.json",
       "reason": null,
       "failures": 0,
@@ -5482,7 +5491,8 @@
       "lastCheckedAt": "2026-10-31T19:21:47.284Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76614",
@@ -5640,7 +5650,7 @@
         "sha256": "d970522a10711e9111b4f5b1dbea6e4dba05100f0bd476138b84238d0cc9ba54",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/77567.json",
       "reason": null,
       "failures": 0,
@@ -5648,7 +5658,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77617",
@@ -5669,7 +5680,7 @@
         "sha256": "d33ac85c4772262b78ee25b9e5e9015ee143459351f5a57bc2d7757932a96159",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/77617.json",
       "reason": null,
       "failures": 0,
@@ -5677,7 +5688,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77631",
@@ -5698,7 +5710,7 @@
         "sha256": "0b4b65f2fc52331586ab779a578cc42b20e9b0d8205bdf489f579a0c6726b992",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/77631.json",
       "reason": null,
       "failures": 0,
@@ -5706,7 +5718,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77707",
@@ -5727,7 +5740,7 @@
         "sha256": "9fb1b0f4af7e37b90a983e9bdc01cd332f01c47a81af99b8c49bd54fd8d5d0bd",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/77707.json",
       "reason": null,
       "failures": 0,
@@ -5735,7 +5748,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77708",
@@ -5756,7 +5770,7 @@
         "sha256": "60abc7574ac93329cbfc403abb81e0ab5a50164380aca204e524ccbd3c4c9313",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/77708.json",
       "reason": null,
       "failures": 0,
@@ -5764,7 +5778,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77731",
@@ -5866,7 +5881,7 @@
         "sha256": "ae3f68274b2e5320a0d294fe2f0cec1c0a32c8ec27778f53023daac58985367b",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76158.json",
       "reason": null,
       "failures": 0,
@@ -5874,7 +5889,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77619",
@@ -5895,7 +5911,7 @@
         "sha256": "f7a926712e7290a4d1136b0ee6836e3b3330963344003ee19b4a7341d6212207",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/77619.json",
       "reason": null,
       "failures": 0,
@@ -5903,7 +5919,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77685",
@@ -5951,7 +5968,7 @@
         "sha256": "dc9782630b96e333ce6a61fc53cb71caa30054b0c31ba3dbdcc690b6b46f9e57",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76250.json",
       "reason": null,
       "failures": 0,
@@ -5959,7 +5976,8 @@
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76619",
@@ -6034,7 +6052,7 @@
         "sha256": "f8ede29c0223ce9d74d1933bed556b556bb79b5b7c40b6003ca75bc52f11fa2d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76283.json",
       "reason": null,
       "failures": 0,
@@ -6042,7 +6060,8 @@
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77712",
@@ -6055,14 +6074,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77712",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T00:56:29.248Z",
+      "nextCheckAt": "2026-12-19T07:24:56.597Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
-      "reason": "Waiting for a published scorecard and roster PDF.",
-      "failures": 0,
-      "lastCheckedAt": "2026-12-18T23:56:29.248Z",
+      "reason": "fetch failed",
+      "failures": 1,
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -6084,7 +6103,7 @@
         "sha256": "24c2664153fbbcfa1daa20c396f16fad203fde8148fb15ab2ec6e9b20c48a479",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/75335.json",
       "reason": null,
       "failures": 0,
@@ -6092,7 +6111,8 @@
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "75336",
@@ -6194,7 +6214,7 @@
         "sha256": "9e6f107684bc5faf67ea595c5be3018b88fb61f76bbe64093db504741fc616f0",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76153.json",
       "reason": null,
       "failures": 0,
@@ -6202,7 +6222,8 @@
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76256",
@@ -6223,7 +6244,7 @@
         "sha256": "1470cebfcd899d0673117efc27289b127882c16c3a09ddcfa16d84206ab76879",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76256.json",
       "reason": null,
       "failures": 0,
@@ -6231,7 +6252,8 @@
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76257",
@@ -6518,7 +6540,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76146",
@@ -6543,11 +6566,12 @@
       "reason": null,
       "lastCheckedAt": "2026-10-24T08:32:44.540Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "file": "matches/76146.json",
       "sets": 4,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76147",
@@ -6576,7 +6600,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76251",
@@ -6605,7 +6630,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76253",
@@ -6632,9 +6658,10 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76622",
@@ -6661,9 +6688,10 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76646",
@@ -6690,9 +6718,10 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77435",
@@ -6858,9 +6887,10 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "75330",
@@ -6887,9 +6917,10 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76249",
@@ -6916,9 +6947,10 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76252",
@@ -6945,9 +6977,10 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76620",
@@ -6974,9 +7007,10 @@
       "sets": 5,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77391",
@@ -7057,9 +7091,10 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z",
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
-      "liberoVersion": 1
+      "liberoVersion": 1,
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77674",
@@ -7088,7 +7123,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77699",
@@ -7117,7 +7153,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77845",
@@ -7188,7 +7225,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77848",
@@ -7250,15 +7288,15 @@
       "matchNumber": "150368",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78038",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78038",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78038"
       },
-      "failures": 60,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 61,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -7271,15 +7309,15 @@
       "matchNumber": "150369",
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78039",
-      "status": "review",
-      "nextCheckAt": "2026-12-19T02:28:19.735Z",
+      "status": "pending",
+      "nextCheckAt": "2026-12-20T05:24:56.597Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78039",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78039"
       },
-      "failures": 60,
-      "reason": "A starting player is missing or unreadable.",
-      "lastCheckedAt": "2026-12-18T02:28:19.735Z",
+      "failures": 61,
+      "reason": "fetch failed",
+      "lastCheckedAt": "2026-12-19T05:24:56.597Z",
       "parserVersion": 5
     },
     {
@@ -7471,7 +7509,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77425",
@@ -7558,7 +7597,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77613",
@@ -7608,7 +7648,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77691",
@@ -7666,7 +7707,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76635",
@@ -7695,7 +7737,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77562",
@@ -7724,7 +7767,8 @@
       "parserVersion": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76140",
@@ -7782,7 +7826,8 @@
       "bestOf": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76630",
@@ -7811,7 +7856,8 @@
       "bestOf": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "76641",
@@ -7890,7 +7936,8 @@
       "bestOf": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77563",
@@ -8114,7 +8161,8 @@
       "sets": 2,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     },
     {
       "id": "77566",
@@ -8164,8 +8212,9 @@
       "sets": 5,
       "liberoLastCheckedAt": "2026-12-18T20:36:29.697Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T02:36:29.697Z"
+      "liberoNextCheckAt": "2026-12-19T11:25:02.814Z",
+      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
     }
   ],
-  "lastCheckedAt": "2026-12-18T23:56:29.248Z"
+  "lastCheckedAt": "2026-12-19T05:24:56.597Z"
 }
