@@ -298,12 +298,12 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76649",
       "status": "ready",
-      "nextCheckAt": "2026-12-19T02:36:08.977Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=76649",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=76649",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=76649",
-        "sha256": "1197db33ec4e2c53565b69c815ef8c61a8cb9c24e34d329085de3ea61ceca145",
+        "sha256": "49fb1e8c81a53e48ba70bcc09276cdcde083f4ddc092e3b14512fe2394b95815",
         "check": "PDF checks + public point-history comparison"
       },
       "liberoNextCheckAt": null,
@@ -311,7 +311,7 @@
       "reason": null,
       "failures": 0,
       "sets": 4,
-      "lastCheckedAt": "2026-12-18T20:36:08.977Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -325,22 +325,22 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77381",
       "status": "ready",
-      "nextCheckAt": "2026-12-13T22:09:06.730Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77381",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77381",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77381",
-        "sha256": "83193196de1b5c58c1546e97e1f794122695e6f4cf7fa2fd9e0dbbf3de6a8376",
+        "sha256": "5946fd4f032a3870a8ef5b44293b9a19940c23fa377cd3dbafedb636112f70e9",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-20T01:52:53.422Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77381.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
-      "lastCheckedAt": "2026-12-13T16:09:06.730Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T19:52:53.422Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -354,22 +354,22 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77404",
       "status": "ready",
-      "nextCheckAt": "2026-12-14T12:30:31.947Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77404",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77404",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77404",
-        "sha256": "53462fd2e70b862e6254748cad49090030d37c4f838bb0a4de84880be24c8e47",
+        "sha256": "e88d96df798e78913cde8bacb6329a1d7d565538dc7cfb7e7388ecf2307b35ea",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-20T01:52:53.422Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77404.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
-      "lastCheckedAt": "2026-12-14T06:30:31.947Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T19:52:53.422Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -383,14 +383,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77458",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T20:52:34.846Z",
+      "nextCheckAt": "2026-12-20T00:09:37.202Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-19T19:52:34.846Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -404,12 +404,12 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77564",
       "status": "ready",
-      "nextCheckAt": "2026-12-14T12:30:31.947Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77564",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77564",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77564",
-        "sha256": "16e6792b41b170f1a72295dd215a4d1593f1dbf33bd57863ca51cce9c317a756",
+        "sha256": "e7885d5329a3d3af39e5cced94dac2b2feccf85f69f62d12d1f1650e2b63f187",
         "check": "PDF checks + public point-history comparison"
       },
       "liberoNextCheckAt": null,
@@ -417,7 +417,7 @@
       "reason": null,
       "failures": 0,
       "sets": 4,
-      "lastCheckedAt": "2026-12-14T06:30:31.947Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -431,22 +431,22 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77585",
       "status": "ready",
-      "nextCheckAt": "2026-12-14T12:30:31.947Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77585",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77585",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77585",
-        "sha256": "1c8621da509ea8cdf9c0de653c05d9acdeea5a2c00e8eeaf10ad7a9950583493",
+        "sha256": "a3b5a264ac4c5dd2175450d84e96afdba3682b4b7ef4d2fb6741c140fb3a83e8",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-20T01:52:53.422Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77585.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
-      "lastCheckedAt": "2026-12-14T06:30:31.947Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T19:52:53.422Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -460,12 +460,12 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77640",
       "status": "ready",
-      "nextCheckAt": "2026-12-13T22:09:06.730Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77640",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77640",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77640",
-        "sha256": "b47e5253c9a4e05bf5f431669b13380ab8038309d7d9fb81858154bdb2450a4d",
+        "sha256": "1fd851ff4e9b86f6d40f52bae823c9341b6b3e5554650db1c1feea09cde03cbd",
         "check": "PDF checks + public point-history comparison"
       },
       "liberoNextCheckAt": null,
@@ -473,7 +473,7 @@
       "reason": null,
       "failures": 0,
       "sets": 5,
-      "lastCheckedAt": "2026-12-13T16:09:06.730Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -487,12 +487,12 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77687",
       "status": "ready",
-      "nextCheckAt": "2026-12-13T22:09:06.730Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77687",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77687",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77687",
-        "sha256": "f7a8792e2759bdd1cb01eb9b9f8d1014f66e1d2380a114fd4585d0286aff8c47",
+        "sha256": "c731ad996d7adaab06d65c3bf333a94a8445f08cd99220a5d1a2d537eafce89d",
         "check": "PDF checks + public point-history comparison"
       },
       "liberoNextCheckAt": null,
@@ -500,7 +500,7 @@
       "reason": null,
       "failures": 0,
       "sets": 3,
-      "lastCheckedAt": "2026-12-13T16:09:06.730Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -514,22 +514,22 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77690",
       "status": "ready",
-      "nextCheckAt": "2026-12-13T22:09:06.730Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77690",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77690",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77690",
-        "sha256": "0900b7c454311cfce36f0674fd01695b190842f69d301c43ea65bd0980dc7215",
+        "sha256": "f7cc0772ccacae6d04cb84ef7e456a778336fa0da524cc490862bc54c5aa6e12",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-20T01:52:53.422Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77690.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
-      "lastCheckedAt": "2026-12-13T16:09:06.730Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T19:52:53.422Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -543,22 +543,22 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77725",
       "status": "ready",
-      "nextCheckAt": "2026-12-13T22:09:06.730Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=77725",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=77725",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77725",
-        "sha256": "1444292ac0eb2122c9e3b254fc57427c85d9923ff89a869163b4c901230d2da5",
+        "sha256": "84bdc5556532221d04aa5766832b898cb79aba70129474486b97f26f74a7c431",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-20T01:52:53.422Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77725.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
-      "lastCheckedAt": "2026-12-13T16:09:06.730Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T19:52:53.422Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -572,12 +572,12 @@
       "bestOf": 3,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78063",
       "status": "ready",
-      "nextCheckAt": "2026-12-14T12:30:31.947Z",
+      "nextCheckAt": "2026-12-20T05:09:37.202Z",
       "source": {
         "scorecardUrl": "https://api.volleyball.dk/api/pdf/scorecard/?matchID=78063",
         "rosterUrl": "https://api.volleyball.dk/api/pdf/roster/?matchID=78063",
         "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=78063",
-        "sha256": "31a7193c02044b45eb70c1291974f36a91315849a015c319cbc20a8d45f3b231",
+        "sha256": "e3d097ffedca8330f9ff338633c5628939907db5ae707121ad286bd9d325f45d",
         "check": "PDF checks + public point-history comparison"
       },
       "liberoNextCheckAt": null,
@@ -585,7 +585,7 @@
       "reason": null,
       "failures": 0,
       "sets": 2,
-      "lastCheckedAt": "2026-12-14T06:30:31.947Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -2788,14 +2788,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77681",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T20:52:34.846Z",
+      "nextCheckAt": "2026-12-20T00:09:37.202Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-19T19:52:34.846Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -3058,14 +3058,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77383",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T20:52:34.846Z",
+      "nextCheckAt": "2026-12-20T00:09:37.202Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-19T19:52:34.846Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -4703,14 +4703,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77700",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T20:52:34.846Z",
+      "nextCheckAt": "2026-12-20T00:09:37.202Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-19T19:52:34.846Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -5308,16 +5308,15 @@
         "sha256": "230c6eb0a6b57dbf80e567fcb70b9d4626e646d17ffdaeb242af4dbe3b96914d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T17:03:48.549Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/75341.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-31T22:52:11.835Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-18T23:56:48.589Z",
-      "liberoVersion": 1,
-      "liberoRefreshWarning": "Libero history refresh failed; saved match retained: fetch failed"
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
+      "liberoVersion": 1
     },
     {
       "id": "75343",
@@ -5365,14 +5364,14 @@
         "sha256": "a1e16b1d11d9dcfb0a96363bd33cdf89dddc734d950450ecd55d730871c13649",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76259.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-31T14:49:23.551Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5448,14 +5447,14 @@
         "sha256": "742915e2089892ea531052b99a41fde497f1bfe1f58604391fb0a00126a22b90",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76263.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-31T19:21:47.284Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5504,14 +5503,14 @@
         "sha256": "d3e92b3d4d0089494e2ade1570e3650868ff6532a5c1ff9d284bb147bf54a055",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76613.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-31T19:21:47.284Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5670,14 +5669,14 @@
         "sha256": "d970522a10711e9111b4f5b1dbea6e4dba05100f0bd476138b84238d0cc9ba54",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77567.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5699,14 +5698,14 @@
         "sha256": "d33ac85c4772262b78ee25b9e5e9015ee143459351f5a57bc2d7757932a96159",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77617.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5728,14 +5727,14 @@
         "sha256": "0b4b65f2fc52331586ab779a578cc42b20e9b0d8205bdf489f579a0c6726b992",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77631.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5757,14 +5756,14 @@
         "sha256": "9fb1b0f4af7e37b90a983e9bdc01cd332f01c47a81af99b8c49bd54fd8d5d0bd",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77707.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5786,14 +5785,14 @@
         "sha256": "60abc7574ac93329cbfc403abb81e0ab5a50164380aca204e524ccbd3c4c9313",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77708.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5896,14 +5895,14 @@
         "sha256": "ae3f68274b2e5320a0d294fe2f0cec1c0a32c8ec27778f53023daac58985367b",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76158.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5925,14 +5924,14 @@
         "sha256": "f7a926712e7290a4d1136b0ee6836e3b3330963344003ee19b4a7341d6212207",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/77619.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -5981,14 +5980,14 @@
         "sha256": "dc9782630b96e333ce6a61fc53cb71caa30054b0c31ba3dbdcc690b6b46f9e57",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76250.json",
       "reason": null,
       "failures": 0,
       "sets": 4,
       "lastCheckedAt": "2026-10-30T18:39:39.286Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6064,14 +6063,14 @@
         "sha256": "f8ede29c0223ce9d74d1933bed556b556bb79b5b7c40b6003ca75bc52f11fa2d",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76283.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6085,14 +6084,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77712",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T20:52:34.846Z",
+      "nextCheckAt": "2026-12-20T00:09:37.202Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-19T19:52:34.846Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -6114,14 +6113,14 @@
         "sha256": "24c2664153fbbcfa1daa20c396f16fad203fde8148fb15ab2ec6e9b20c48a479",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/75335.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6224,14 +6223,14 @@
         "sha256": "9e6f107684bc5faf67ea595c5be3018b88fb61f76bbe64093db504741fc616f0",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76153.json",
       "reason": null,
       "failures": 0,
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6253,14 +6252,14 @@
         "sha256": "1470cebfcd899d0673117efc27289b127882c16c3a09ddcfa16d84206ab76879",
         "check": "PDF checks + public point-history comparison"
       },
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76256.json",
       "reason": null,
       "failures": 0,
       "sets": 5,
       "lastCheckedAt": "2026-10-24T12:15:11.455Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6546,9 +6545,9 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "76146",
@@ -6573,10 +6572,10 @@
       "reason": null,
       "lastCheckedAt": "2026-10-24T08:32:44.540Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
       "file": "matches/76146.json",
       "sets": 4,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6604,9 +6603,9 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "76251",
@@ -6633,9 +6632,9 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "76253",
@@ -6662,8 +6661,8 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6691,8 +6690,8 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6720,8 +6719,8 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T12:20:45.349Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6888,8 +6887,8 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6917,8 +6916,8 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6946,8 +6945,8 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -6975,8 +6974,8 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -7004,8 +7003,8 @@
       "sets": 5,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -7087,8 +7086,8 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z",
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1
     },
     {
@@ -7116,9 +7115,9 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77699",
@@ -7145,9 +7144,9 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77845",
@@ -7216,9 +7215,9 @@
       "sets": 2,
       "lastCheckedAt": "2026-10-24T16:04:52.561Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77848",
@@ -7499,9 +7498,9 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T18:50:17.583Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77425",
@@ -7586,9 +7585,9 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T18:50:17.583Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77613",
@@ -7601,14 +7600,14 @@
       "bestOf": 5,
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77613",
       "status": "pending",
-      "nextCheckAt": "2026-12-19T20:52:34.846Z",
+      "nextCheckAt": "2026-12-20T00:09:37.202Z",
       "source": {
         "scorecardUrl": null,
         "rosterUrl": null
       },
       "reason": "Waiting for a published scorecard and roster PDF.",
       "failures": 0,
-      "lastCheckedAt": "2026-12-19T19:52:34.846Z",
+      "lastCheckedAt": "2026-12-19T23:09:37.202Z",
       "parserVersion": 5
     },
     {
@@ -7636,9 +7635,9 @@
       "sets": 3,
       "lastCheckedAt": "2026-10-24T18:50:17.583Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77691",
@@ -7694,9 +7693,9 @@
       "sets": 5,
       "lastCheckedAt": "2026-10-24T21:39:52.907Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "76635",
@@ -7723,9 +7722,9 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T21:39:52.907Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77562",
@@ -7752,9 +7751,9 @@
       "sets": 4,
       "lastCheckedAt": "2026-10-24T21:39:52.907Z",
       "parserVersion": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "76140",
@@ -7810,9 +7809,9 @@
       "lastCheckedAt": "2026-10-24T21:39:52.907Z",
       "parserVersion": 5,
       "bestOf": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "76630",
@@ -7839,9 +7838,9 @@
       "lastCheckedAt": "2026-10-24T21:39:52.907Z",
       "parserVersion": 5,
       "bestOf": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "76641",
@@ -7918,9 +7917,9 @@
       "lastCheckedAt": "2026-10-24T21:39:52.907Z",
       "parserVersion": 5,
       "bestOf": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77563",
@@ -8142,9 +8141,9 @@
       },
       "file": "matches/78036.json",
       "sets": 2,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     },
     {
       "id": "77566",
@@ -8192,10 +8191,10 @@
       },
       "file": "matches/77724.json",
       "sets": 5,
-      "liberoLastCheckedAt": "2026-12-19T15:57:25.449Z",
+      "liberoLastCheckedAt": "2026-12-19T23:09:58.693Z",
       "liberoVersion": 1,
-      "liberoNextCheckAt": "2026-12-19T21:57:25.449Z"
+      "liberoNextCheckAt": "2026-12-20T05:09:58.693Z"
     }
   ],
-  "lastCheckedAt": "2026-12-19T19:52:34.846Z"
+  "lastCheckedAt": "2026-12-19T23:09:37.202Z"
 }
