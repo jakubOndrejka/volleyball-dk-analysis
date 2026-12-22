@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:09:05.254Z",
+  "updatedAt": "2026-12-22T16:56:03.206Z",
   "teams": [
     {
       "pos": 1,
@@ -631,19 +631,6 @@
       "completed": false
     },
     {
-      "matchId": "77706",
-      "matchNumber": "150280",
-      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77706",
-      "date": "2027-01-23",
-      "time": "13:30",
-      "home": "Farum VK.3",
-      "away": "Gentofte Volley.4",
-      "venue": "Ny Holtehal",
-      "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": null,
-      "completed": false
-    },
-    {
       "matchId": "77705",
       "matchNumber": "150279",
       "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77705",
@@ -653,6 +640,19 @@
       "away": "Glostrup IC.2",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
+      "score": null,
+      "completed": false
+    },
+    {
+      "matchId": "77706",
+      "matchNumber": "150280",
+      "matchUrl": "https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Kamp-Information.aspx?KampId=77706",
+      "date": "2027-01-23",
+      "time": "18:30",
+      "home": "Farum VK.3",
+      "away": "Gentofte Volley.4",
+      "venue": "Ny Holtehal",
+      "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
       "score": null,
       "completed": false
     },
